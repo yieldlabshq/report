@@ -57,9 +57,13 @@
 | 3.2     | 11/11/26 | Amaro Villar, Anjali | Validation Interviews (6.3), evaluación según heurísticas (6.3.3) y Auditoría de Experiencias de Usuario (6.4.1) |
 | 3.3     | 11/11/26 | Amaro Villar, Anjali | Continuous Monitoring (7.4) |
 | 3.4     | 11/11/26 | Amaro Villar, Anjali | Experiment Planning (8.1), Experiment Design (8.2), To-Be User Stories (8.3.1), To-Be Product Backlog (8.3.2) y conclusiones del AV2 |
-| 4.0     | 02/12/26 | Amaro Villar, Anjali | Estructura del TB2: secciones 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto, y videos de las Conclusiones en el índice y el cuerpo |
-| 4.1     | 02/12/26 | Amaro Villar, Anjali | Pipeline-supported To-Be Lifecycle (8.3.3), Sprint 2 y evidencias de implementación de E1 – E8, To-Be Validation Interviews (8.3.4) |
-| 4.2     | 02/12/26 | Amaro Villar, Anjali | Experiment Aftermath & Analysis (8.4), Shareback (8.5.1), Pre-launch (8.6), Matriz de Evaluación Ética y de Impacto, conclusiones y Student Outcome del TB2 |
+| 4.0     | 26/11/26 | Amaro Villar, Anjali | Estructura del TB2: secciones 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto, y videos de las Conclusiones en el índice y el cuerpo |
+| 4.1     | 28/11/26 | Amaro Villar, Anjali | Pipeline-supported To-Be Lifecycle (8.3.3), Sprint Backlog del Sprint 2 (8.3.3.1) y Landing Page Evidence (8.3.3.2) |
+| 4.2     | 29/11/26 | Acuache Lucas, Mathias Joaquin | Frontend-Web Application Evidence de E1, E3, E5 y E6 (8.3.3.3) y RESTful API Evidence (8.3.3.5) |
+| 4.3     | 29/11/26 | Pillaca Vidal, Luis Angel | Native-Mobile Application Evidence de E2, E4, E7 y E8 (8.3.3.4) y Team Collaboration Insights (8.3.3.6) |
+| 4.4     | 30/11/26 | García Bernal, Daniela | To-Be Validation Interviews (8.3.4) y Shareback Session Artifacts (8.5.1) |
+| 4.5     | 01/12/26 | Amaro Villar, Anjali | Experiment Aftermath & Analysis (8.4), Resumen GIST (8.6.1), Matriz de Evaluación Ética y de Impacto y conclusiones del TB2 |
+| 4.6     | 02/12/26 | YieldLabs | Student Outcome del TB2 de cada integrante, video About-the-Team y Collaboration Insights del informe |
 
 <hr class="page-break">
 
@@ -113,7 +117,9 @@ Durante el AV2, las secciones nuevas del informe (6.2, 6.3, 6.4.1, 7.4 y Capítu
 
 Durante el TB2, las secciones 8.3.3 a 8.6, la Matriz de Evaluación Ética y de Impacto y las conclusiones se desarrollaron en ramas `feature/tb2-*` y se integraron a `develop` mediante Pull Requests.
 
-<!-- Captura: Insights > Contributors del repositorio del informe al cierre del TB2. -->
+![Contribuidores del repositorio del informe](assets/github-insights/report-contributors-tb1.png)
+
+*Figura. Insights > Contributors del repositorio `yieldlabshq/report` en este avance.*
 
 <hr class="page-break">
 
@@ -275,12 +281,10 @@ Durante el TB2, las secciones 8.3.3 a 8.6, la Matriz de Evaluación Ética y de 
   - [8.5. Continuous Learning](#85-continuous-learning)
     - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
   - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
-    - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
-    - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
+    - [8.6.1. Resumen usando Gees Framework](#861-resumen-usando-gees-framework)
 - [Matriz de Evaluación Ética y de Impacto](#matriz-de-evaluación-ética-y-de-impacto)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-  - [Video App Validation](#video-app-validation)
   - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
@@ -5553,7 +5557,13 @@ Durante el Sprint 2 cada integrante se hizo cargo de las variantes de los bounde
 | García Bernal, Daniela | Asistente de verificación de E5, variantes móviles de E4, E7 y E8, y diseño y moderación de las sesiones. |
 | Pillaca Vidal, Luis Angel | Asignación de variantes en el móvil, recarga en confirmación de E2, nota de riesgo de demostración y registro de eventos móvil. |
 
-<!-- Captura: GitHub Insights > Contributors de vankoo-mype-web, vankoo-investor-mobile, vankoo-notification-service y vankoo-risk-service, tras integrar las ramas feature/experimentos-* en develop. -->
+<table>
+<tr><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/invoicing-service-contributors.png" alt="Contribuidores de vankoo-invoicing-service" width="420"><br><b>Invoicing Service</b></td><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/api-gateway-contributors.png" alt="Contribuidores de vankoo-api-gateway" width="420"><br><b>API Gateway</b></td></tr>
+<tr><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/investment-service-contributors.png" alt="Contribuidores de vankoo-investment-service" width="420"><br><b>Investment Service</b></td><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/iam-service-contributors.png" alt="Contribuidores de vankoo-iam-service" width="420"><br><b>IAM Service</b></td></tr>
+<tr><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/profile-service-contributors.png" alt="Contribuidores de vankoo-profile-service" width="420"><br><b>Profile Service</b></td><td align="center"><img src="./assets/cap5-product-implementation/collaboration-insights/landing-page-contributors.png" alt="Contribuidores de vankoo-landing-page" width="420"><br><b>Landing Page</b></td></tr>
+</table>
+
+*Figura 8.3.3.6.1. Insights > Contributors de los repositorios de código de Vankoo en este avance.*
 
 ### 8.3.4. To-Be Validation Interviews
 
@@ -5766,18 +5776,9 @@ El 30 de noviembre de 2026 el equipo hizo una sesión de shareback de 60 minutos
 | E7 | …explicar el grado de riesgo alinea la elección con el perfil declarado. | Implementar B | García Bernal, Daniela |
 | E8 | …la etiqueta verde desempata, pero no compensa diferencias de plazo o TEA. | Mantener A y probar Q8' | Amaro Villar, Anjali |
 
-<!-- Captura: tablero de la sesión de shareback (Miro) -->
-
 ## 8.6. To-Be Software Platform Pre-launch
 
-### 8.6.1. About-the-Product Intro Video
-
-Video About-the-Product de la versión To-Be de Vankoo.
-
-* **Enlace:** [Video About-the-Product](#)
-* **Duración:** –
-
-### 8.6.2. Resumen usando Gees Framework
+### 8.6.1. Resumen usando Gees Framework
 
 El resumen del producto To-Be se organiza con el framework GIST (Goals, Ideas, Step-projects, Tasks), que conecta los objetivos del negocio con las ideas que se comprobaron y con el trabajo que las hizo posibles.
 
@@ -5880,17 +5881,11 @@ La matriz evalúa el impacto de Vankoo más allá de las métricas del negocio, 
 * Comprobar Q9 (aviso por WhatsApp) y Q8' (impacto verde cuantificado) en el siguiente ciclo.
 * Retirar los feature flags de los experimentos comprobados para no acumular código muerto.
 
-## Video App Validation
-
-Video de la prueba de usuarios de la aplicación del inversionista, distribuida con Firebase App Distribution.
-
-* **Enlace:** [Video App Validation](#)
-
 ## Video About-the-Team
 
 Video de presentación del equipo YieldLabs y de su trabajo durante el curso.
 
-* **Enlace:** [Video About-the-Team](#)
+* **Enlace:** [https://canva.link/eqyznblod8kh3gs](https://canva.link/eqyznblod8kh3gs)
 
 <hr class="page-break">
 
