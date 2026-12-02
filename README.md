@@ -5498,7 +5498,7 @@ La aplicación del inversionista implementa las variantes B de los otros cuatro 
 | E2 – Recarga en confirmación | Se puede iniciar otra recarga mientras la anterior espera la confirmación de Stripe | Aviso "Tienes una recarga en confirmación", acceso al estado del pago y bloqueo de una segunda recarga | `finance/presentation/topup/TopUpScreen.kt` |
 | E4 – Mínimo visible | El mínimo aparece solo cuando el monto ingresado es inválido | "Mínimo S/ X · Restan S/ Y por fondear" visible antes de escribir el monto | `investment/presentation/confirm/ConfirmInvestmentScreen.kt` |
 | E7 – Riesgo explicado | Solo la letra del grado (A, B o C) | Explicación desplegable "¿Qué significa el grado X?" con lo que ocurre si el pagador se atrasa | `investment/presentation/components/ExperimentPanels.kt` |
-| E8 – Impacto verde visible | Insignia "Verde" | Etiqueta de impacto con el respaldo de la certificación ISO 14001, en la tarjeta y en el detalle | `investment/presentation/components/AuctionCard.kt` |
+| E8 – Impacto verde visible | Insignia "Factura verde" | Etiqueta de impacto con el respaldo de la certificación ISO 14001, en la tarjeta y en el detalle | `investment/presentation/components/AuctionCard.kt` |
 
 <img src="./assets/cap8-experiment-driven-development/e2-recarga-b.png" alt="E2, versión B: aviso de recarga en confirmación y botón de recarga bloqueado." width="320">
 
@@ -5518,7 +5518,7 @@ La aplicación del inversionista implementa las variantes B de los otros cuatro 
 
 <img src="./assets/cap8-experiment-driven-development/e8-mercado-a.png" alt="E8, versión A: tarjeta del mercado con la insignia verde." width="320">
 
-*Figura 8.3.3.4.5. E8, versión A: tarjeta del mercado con la insignia verde.*
+*Figura 8.3.3.4.5. E8, versión A: tarjeta del mercado con la insignia "Factura verde".*
 
 <img src="./assets/cap8-experiment-driven-development/e8-mercado-b.png" alt="E8, versión B: tarjeta del mercado con la etiqueta de impacto verde." width="320">
 
@@ -5795,7 +5795,7 @@ El resumen del producto To-Be se organiza con el framework GIST (Goals, Ideas, S
 
 # Matriz de Evaluación Ética y de Impacto
 
-La matriz evalúa el impacto de Vankoo más allá de las métricas del negocio, en las siete dimensiones del Anexo F, y registra las decisiones de diseño tomadas o comprometidas en respuesta.
+La matriz evalúa el impacto de Vankoo más allá de las métricas del negocio, en las siete dimensiones que propone la guía del trabajo final (Anexo F), y registra las decisiones de diseño tomadas o comprometidas en respuesta.
 
 | Dimensión / Criterio a evaluar | Identificación de riesgos e impactos (positivos y negativos) | Evaluación del impacto (¿a quién afecta y cuál es la magnitud?) | Estrategias de mitigación y acciones de diseño |
 |---|---|---|---|
