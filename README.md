@@ -57,9 +57,13 @@
 | 3.2     | 11/11/26 | Amaro Villar, Anjali | Validation Interviews (6.3), evaluación según heurísticas (6.3.3) y Auditoría de Experiencias de Usuario (6.4.1) |
 | 3.3     | 11/11/26 | Amaro Villar, Anjali | Continuous Monitoring (7.4) |
 | 3.4     | 11/11/26 | Amaro Villar, Anjali | Experiment Planning (8.1), Experiment Design (8.2), To-Be User Stories (8.3.1), To-Be Product Backlog (8.3.2) y conclusiones del AV2 |
-| 4.0     | 02/12/26 | Amaro Villar, Anjali | Estructura del TB2: secciones 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto, y videos de las Conclusiones en el índice y el cuerpo |
-| 4.1     | 02/12/26 | Amaro Villar, Anjali | Pipeline-supported To-Be Lifecycle (8.3.3), Sprint 2 y evidencias de implementación de E1 – E8, To-Be Validation Interviews (8.3.4) |
-| 4.2     | 02/12/26 | Amaro Villar, Anjali | Experiment Aftermath & Analysis (8.4), Shareback (8.5.1), Pre-launch (8.6), Matriz de Evaluación Ética y de Impacto, conclusiones y Student Outcome del TB2 |
+| 4.0     | 26/11/26 | Amaro Villar, Anjali | Estructura del TB2: secciones 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto, y videos de las Conclusiones en el índice y el cuerpo |
+| 4.1     | 28/11/26 | Amaro Villar, Anjali | Pipeline-supported To-Be Lifecycle (8.3.3), Sprint Backlog del Sprint 2 (8.3.3.1) y Landing Page Evidence (8.3.3.2) |
+| 4.2     | 29/11/26 | Acuache Lucas, Mathias Joaquin | Frontend-Web Application Evidence de E1, E3, E5 y E6 (8.3.3.3) y RESTful API Evidence (8.3.3.5) |
+| 4.3     | 29/11/26 | Pillaca Vidal, Luis Angel | Native-Mobile Application Evidence de E2, E4, E7 y E8 (8.3.3.4) y Team Collaboration Insights (8.3.3.6) |
+| 4.4     | 30/11/26 | García Bernal, Daniela | To-Be Validation Interviews (8.3.4) y Shareback Session Artifacts (8.5.1) |
+| 4.5     | 01/12/26 | Amaro Villar, Anjali | Experiment Aftermath & Analysis (8.4), Resumen GIST (8.6.1), Matriz de Evaluación Ética y de Impacto y conclusiones del TB2 |
+| 4.6     | 02/12/26 | YieldLabs | Student Outcome del TB2 de cada integrante, video About-the-Team y Collaboration Insights del informe |
 
 <hr class="page-break">
 
