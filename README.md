@@ -57,6 +57,9 @@
 | 3.2     | 11/11/26 | Amaro Villar, Anjali | Validation Interviews (6.3), evaluación según heurísticas (6.3.3) y Auditoría de Experiencias de Usuario (6.4.1) |
 | 3.3     | 11/11/26 | Amaro Villar, Anjali | Continuous Monitoring (7.4) |
 | 3.4     | 11/11/26 | Amaro Villar, Anjali | Experiment Planning (8.1), Experiment Design (8.2), To-Be User Stories (8.3.1), To-Be Product Backlog (8.3.2) y conclusiones del AV2 |
+| 4.0     | 02/12/26 | Amaro Villar, Anjali | Estructura del TB2: secciones 8.3.3 a 8.6, Matriz de Evaluación Ética y de Impacto, y videos de las Conclusiones en el índice y el cuerpo |
+| 4.1     | 02/12/26 | Amaro Villar, Anjali | Pipeline-supported To-Be Lifecycle (8.3.3), Sprint 2 y evidencias de implementación de E1 – E8, To-Be Validation Interviews (8.3.4) |
+| 4.2     | 02/12/26 | Amaro Villar, Anjali | Experiment Aftermath & Analysis (8.4), Shareback (8.5.1), Pre-launch (8.6), Matriz de Evaluación Ética y de Impacto, conclusiones y Student Outcome del TB2 |
 
 <hr class="page-break">
 
@@ -105,6 +108,12 @@ Durante el TB1, los cuatro integrantes trabajaron el informe en sus ramas `featu
 Durante el AV2, las secciones nuevas del informe (6.2, 6.3, 6.4.1, 7.4 y Capítulo VIII) se desarrollaron en ramas `feature/av2-*` y se integraron a `develop` mediante Pull Requests, siguiendo Conventional Commits (`docs: ...`). El detalle de cada versión se encuentra en el Registro de Versiones del Informe.
 
 ![img_6.png](img_6.png)
+
+**TB2**
+
+Durante el TB2, las secciones 8.3.3 a 8.6, la Matriz de Evaluación Ética y de Impacto y las conclusiones se desarrollaron en ramas `feature/tb2-*` y se integraron a `develop` mediante Pull Requests.
+
+<!-- Captura: Insights > Contributors del repositorio del informe al cierre del TB2. -->
 
 <hr class="page-break">
 
@@ -250,7 +259,29 @@ Durante el AV2, las secciones nuevas del informe (6.2, 6.3, 6.4.1, 7.4 y Capítu
   - [8.3. Experimentation](#83-experimentation)
     - [8.3.1. To-Be User Stories](#831-to-be-user-stories)
     - [8.3.2. To-Be Product Backlog](#832-to-be-product-backlog)
+    - [8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle](#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle)
+      - [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs)
+      - [8.3.3.2. Implemented To-Be Landing Page Evidence](#8332-implemented-to-be-landing-page-evidence)
+      - [8.3.3.3. Implemented To-Be Frontend-Web Application Evidence](#8333-implemented-to-be-frontend-web-application-evidence)
+      - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
+      - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
+      - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+    - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
+      - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
+      - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
+  - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
+    - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
+    - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
+  - [8.5. Continuous Learning](#85-continuous-learning)
+    - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+  - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
+    - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
+    - [8.6.2. Resumen usando Gees Framework](#862-resumen-usando-gees-framework)
+- [Matriz de Evaluación Ética y de Impacto](#matriz-de-evaluación-ética-y-de-impacto)
 - [Conclusiones](#conclusiones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video App Validation](#video-app-validation)
+  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
 
@@ -271,8 +302,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |:--------------------|:--------------------|:-------------|
-| **4.c.1** Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software | **Acuache Lucas, Mathias Joaquin**<br>**AV1**<br>Participe en la elaboración del Information Architecture e Implemented Frontend-Web Application Evidence.<br><br>**TB1**<br>Implementé el API Gateway, cuyo filtro de autorización valida el token JWT y rechaza con 401 toda petición sin credenciales válidas, y elaboré las pruebas de ese filtro (6.1.2), asumiendo la responsabilidad de proteger los datos financieros de MYPEs e inversionistas. En el informe definí las prácticas de Continuous Delivery (7.2), que exigen revisión y aprobación antes de llevar un cambio a producción.<br><br>**AV2**<br>En la auditoría de experiencias de usuario (6.4.1) evalué el módulo móvil de registro, billetera y recarga, verificando que el saldo y los movimientos se muestren con claridad, ya que de esa información depende que el inversionista confíe su dinero a la plataforma. En el monitoreo continuo (7.4) documenté que en producción solo se exponen los endpoints de salud e información, para no publicar datos internos de los servicios.<br><br>**Amaro Villar, Anjali**<br>**AV1**<br>_Me enfoqué en garantizar que el diseño de nuestra solución respete la privacidad de la información, promoviendo la transparencia y el cumplimiento de estándares éticos durante el desarrollo._<br><br>**TB1**<br>Implementé el pipeline de CI/CD de los repositorios del API Gateway y del Invoicing Service sin exponer credenciales: en CI solo se usan valores de prueba y los secretos de producción quedan en el entorno protegido `production` de GitHub. Me aseguré de que el informe documente únicamente evidencia verificable, como las ejecuciones reales del pipeline y las pruebas que existen en los repositorios, y corregí las afirmaciones que no coincidían con el código. Documenté la suite BDD (6.1.3) y las prácticas de Continuous Deployment (7.3.1).<br><br>**AV2**<br>En el análisis estático (6.2) reporté los hallazgos de ESLint y las vulnerabilidades de dependencias tal como resultaron de la ejecución real, e indiqué que los Pull Requests no tenían una aprobación formal registrada, en lugar de presentar un resultado más favorable. En el tracking plan (8.2.8) establecí que los eventos de analítica usen identificadores seudonimizados y no registren datos personales ni montos asociados a la identidad del usuario.<br><br>**García Bernal, Daniela**<br>**AV1**<br>Participé en la elaboración del análisis de usuarios y necesidades del proyecto, incluyendo las entrevistas de Needfinding, User Personas, User Journey Maps, Empathy Maps y As-Is Scenario Mapping.<br><br>**TB1**<br>Elaboré la sección Production Deployment Pipeline Components (7.3.2), en la que definí un proceso de despliegue controlado y reproducible que mantiene la trazabilidad de las versiones publicadas, para que el equipo pueda responder por cada cambio que llega a los usuarios.<br><br>**AV2**<br>Diseñé las entrevistas de validación (6.3.1) con datos de prueba (facturas de ejemplo y la tarjeta de prueba de Stripe), de modo que ningún participante expusiera su información financiera real, y con consentimiento previo para grabar cada sesión.<br><br>**Pillaca Vidal, Luis Angel**<br>**AV1**<br>_Participé en la definición de buenas prácticas de desarrollo y el uso correcto de herramientas, asegurando el trabajo honesto y la ética profesional en el equipo._<br><br>**TB1**<br>Implementé el Investment Service, el Discovery Server y el Invoicing Service, junto con sus pruebas unitarias, de integración y BDD, que validan reglas como el dígito verificador del RUC y la consistencia de los montos de cada factura, de modo que la plataforma no publique información errónea a los inversionistas. En el informe elaboré las pruebas unitarias (6.1.1) y la integración continua (7.1).<br><br>**AV2**<br>Al planificar los experimentos (8.1) definí métricas de control, como los pagos duplicados y las ofertas vencidas sin respuesta, para detener un experimento si perjudica a los usuarios, y establecí que los resultados no se evalúen antes de alcanzar el tamaño de muestra. | **AV1**<br>_Se logró identificar la importancia de la ética profesional en esta etapa inicial del proyecto._<br><br>**TB1**<br>En una plataforma que gestiona dinero de terceros, verificar el software es una responsabilidad profesional: cada cambio pasa por pruebas automatizadas y por revisión antes de integrarse, y el informe se sustenta en evidencia verificable de los repositorios y del pipeline.<br><br>**AV2**<br>Experimentar sobre un producto que gestiona dinero de terceros exige proteger a los usuarios: los experimentos usan datos seudonimizados, incluyen métricas de control que permiten detenerlos y fijan sus criterios de decisión antes de conocer los resultados. |
-| **4.c.2** Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales | **Acuache Lucas, Mathias Joaquin**<br>**AV1**<br>Participe en la elaboración del To-Be Scenario Mapping, General and Web style guidelines, Landing Page Design,Web Application Prototyping, siguiendo los diversos lineamientos para el proyecto.<br><br>**TB1**<br>Al implementar la aplicación web de la MYPE con soporte en español e inglés, consideré el impacto social de que empresarios con distinto nivel de familiaridad digital puedan gestionar sus facturas sin barreras de idioma.<br><br>**AV2**<br>Al definir las alertas de monitoreo (7.4.3) consideré el impacto económico de una caída sobre las MYPEs que esperan su desembolso y los inversionistas con fondos comprometidos, por lo que clasifiqué como críticas las alertas de disponibilidad.<br><br>**Amaro Villar, Anjali**<br>**AV1**<br>_Investigué cómo YieldLabs puede mejorar la accesibilidad tecnológica en la comunidad, analizando su viabilidad económica y asegurando que el producto final sea socialmente inclusivo._<br><br>**TB1**<br>Evalué el impacto económico que tendría una caída del servicio sobre las MYPEs que esperan liquidez y los inversionistas con fondos comprometidos, y por ello incorporé al despliegue la verificación de salud y el rollback automático. Elegí herramientas sin costo para repositorios públicos (GitHub Actions y GitHub Container Registry), lo que hace sostenible el pipeline para una startup en etapa temprana.<br><br>**AV2**<br>En el cálculo de escala (8.2.5) elegí una potencia estadística de 80 % considerando el volumen limitado de usuarios de una startup en etapa temprana, equilibrando el rigor de los resultados con el tiempo que los usuarios esperan una mejora.<br><br>**García Bernal, Daniela**<br>**AV1**<br>Participé en la elaboración del análisis de competidores, las estrategias de diferenciación y la definición del Ubiquitous Language.<br><br>**TB1**<br>Incorporé la verificación posterior al despliegue como etapa del pipeline de producción, considerando que una falla no detectada afectaría directamente a las MYPEs e inversionistas que dependen de la plataforma para su liquidez y sus ahorros.<br><br>**AV2**<br>En las entrevistas de validación identifiqué que las MYPEs sin experiencia en factoring no comprenden la TCEA, lo que llevó a priorizar la explicación del costo del financiamiento en lenguaje simple (US21), para que cada empresario tome una decisión informada.<br><br>**Pillaca Vidal, Luis Angel**<br>**AV1**<br>_Evalué el impacto de YieldLabs, considerando cómo nuestra plataforma puede optimizar recursos y promover beneficios económicos y sociales para nuestros futuros usuarios._<br><br>**TB1**<br>Las validaciones automáticas de facturas que implementé (facturas vencidas, totales que no cuadran o emisor igual al pagador) reducen el riesgo de fraude y de pérdidas para los inversionistas minoristas, lo que contribuye a la confianza en el financiamiento alternativo para las MYPEs en el Perú.<br><br>**AV2**<br>En el To-Be Product Backlog (8.3.2) prioricé las historias que reducen barreras para los usuarios con menos experiencia financiera, como la explicación de la oferta y el monto mínimo de inversión visible, favoreciendo la inclusión de MYPEs e inversionistas minoristas. | **AV1**<br>_Se reconoció el impacto socioeconómico y ambiental positivo de nuestra solución de software._<br><br>**TB1**<br>Automatizar la validación de facturas y el despliegue con verificación y rollback reduce los riesgos económicos para MYPEs e inversionistas, y el uso de herramientas sin costo hace viable sostener estas prácticas en una startup, lo que favorece la inclusión financiera de las MYPEs.<br><br>**AV2**<br>Las decisiones de esta entrega se basaron en evidencia de los usuarios: hacer transparente el costo del financiamiento y claros los montos mínimos favorece decisiones financieras informadas de MYPEs e inversionistas minoristas, y el monitoreo reduce el impacto económico de una falla del servicio. |
+| **4.c.1** Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software | **Acuache Lucas, Mathias Joaquin**<br>**AV1**<br>Participe en la elaboración del Information Architecture e Implemented Frontend-Web Application Evidence.<br><br>**TB1**<br>Implementé el API Gateway, cuyo filtro de autorización valida el token JWT y rechaza con 401 toda petición sin credenciales válidas, y elaboré las pruebas de ese filtro, asumiendo la responsabilidad de proteger los datos financieros de MYPEs e inversionistas. En el informe definí las prácticas de Continuous Delivery, que exigen revisión y aprobación antes de llevar un cambio a producción.<br><br>**AV2**<br>En la auditoría de experiencias de usuario evalué el módulo móvil de registro, billetera y recarga, verificando que el saldo y los movimientos se muestren con claridad, ya que de esa información depende que el inversionista confíe su dinero a la plataforma. En el monitoreo continuo documenté que en producción solo se exponen los endpoints de salud e información, para no publicar datos internos de los servicios.<br><br>**TB2**<br>Implementé las variantes de E1 y E6 en la web de la MYPE sin ocultar la versión A: la explicación de la oferta y el motivo de la observación solo agregan información, para que ningún participante decida con menos datos de los que ya tenía.<br><br>**Amaro Villar, Anjali**<br>**AV1**<br>_Me enfoqué en garantizar que el diseño de nuestra solución respete la privacidad de la información, promoviendo la transparencia y el cumplimiento de estándares éticos durante el desarrollo._<br><br>**TB1**<br>Implementé el pipeline de CI/CD de los repositorios del API Gateway y del Invoicing Service sin exponer credenciales: en CI solo se usan valores de prueba y los secretos de producción quedan en el entorno protegido `production` de GitHub. Me aseguré de que el informe documente únicamente evidencia verificable, como las ejecuciones reales del pipeline y las pruebas que existen en los repositorios, y corregí las afirmaciones que no coincidían con el código. Documenté la suite BDD y las prácticas de Continuous Deployment.<br><br>**AV2**<br>En el análisis estático reporté los hallazgos de ESLint y las vulnerabilidades de dependencias tal como resultaron de la ejecución real, e indiqué que los Pull Requests no tenían una aprobación formal registrada, en lugar de presentar un resultado más favorable. En el tracking plan establecí que los eventos de analítica usen identificadores seudonimizados y no registren datos personales ni montos asociados a la identidad del usuario.<br><br>**TB2**<br>Implementé la nota de riesgo de demostración del entorno de experimentación detrás de una variable explícita (`DEMO_GRADING`), desactivada por defecto, y documenté en el informe que los resultados de 8.4.1 provienen de una simulación y no de usuarios reales, para no presentarlos como evidencia de producción.<br><br>**García Bernal, Daniela**<br>**AV1**<br>Participé en la elaboración del análisis de usuarios y necesidades del proyecto, incluyendo las entrevistas de Needfinding, User Personas, User Journey Maps, Empathy Maps y As-Is Scenario Mapping.<br><br>**TB1**<br>Elaboré la sección Production Deployment Pipeline Components, en la que definí un proceso de despliegue controlado y reproducible que mantiene la trazabilidad de las versiones publicadas, para que el equipo pueda responder por cada cambio que llega a los usuarios.<br><br>**AV2**<br>Diseñé las entrevistas de validación con datos de prueba (facturas de ejemplo y la tarjeta de prueba de Stripe), de modo que ningún participante expusiera su información financiera real, y con consentimiento previo para grabar cada sesión.<br><br>**TB2**<br>Moderé las sesiones de cierre con datos de prueba (cuentas creadas para la sesión y la tarjeta de prueba de Stripe) y detuve la tarea de recarga antes de que un participante pagara dos veces, priorizando su protección sobre la métrica del experimento.<br><br>**Pillaca Vidal, Luis Angel**<br>**AV1**<br>_Participé en la definición de buenas prácticas de desarrollo y el uso correcto de herramientas, asegurando el trabajo honesto y la ética profesional en el equipo._<br><br>**TB1**<br>Implementé el Investment Service, el Discovery Server y el Invoicing Service, junto con sus pruebas unitarias, de integración y BDD, que validan reglas como el dígito verificador del RUC y la consistencia de los montos de cada factura, de modo que la plataforma no publique información errónea a los inversionistas. En el informe elaboré las pruebas unitarias y la integración continua.<br><br>**AV2**<br>Al planificar los experimentos definí métricas de control, como las ofertas vencidas sin respuesta y las inversiones abandonadas, para detener un experimento si perjudica a los usuarios, y establecí que los resultados no se evalúen antes de alcanzar el tamaño de muestra.<br><br>**TB2**<br>Implementé el bloqueo de una segunda recarga mientras la anterior está en confirmación (E2), que protege al inversionista de un doble cobro, y verifiqué que la regla de asignación de variantes fuera la misma en el móvil que en la web, para que cada persona viera una sola versión. | **AV1**<br>_Se logró identificar la importancia de la ética profesional en esta etapa inicial del proyecto._<br><br>**TB1**<br>En una plataforma que gestiona dinero de terceros, verificar el software es una responsabilidad profesional: cada cambio pasa por pruebas automatizadas y por revisión antes de integrarse, y el informe se sustenta en evidencia verificable de los repositorios y del pipeline.<br><br>**AV2**<br>Experimentar sobre un producto que gestiona dinero de terceros exige proteger a los usuarios: los experimentos usan datos seudonimizados, incluyen métricas de control que permiten detenerlos y fijan sus criterios de decisión antes de conocer los resultados.<br><br>**TB2**<br>Experimentar con un producto financiero exige que ninguna variante perjudique al participante y que los resultados se reporten tal como se obtuvieron, incluida su fuente: por eso las variantes solo agregan información, las sesiones usan datos de prueba y el informe declara que los resultados provienen de una simulación. |
+| **4.c.2** Emite juicios informados considerando el impacto de las soluciones de ingeniería de software en contextos globales, económicos, ambientales y sociales | **Acuache Lucas, Mathias Joaquin**<br>**AV1**<br>Participe en la elaboración del To-Be Scenario Mapping, General and Web style guidelines, Landing Page Design,Web Application Prototyping, siguiendo los diversos lineamientos para el proyecto.<br><br>**TB1**<br>Al implementar la aplicación web de la MYPE con soporte en español e inglés, consideré el impacto social de que empresarios con distinto nivel de familiaridad digital puedan gestionar sus facturas sin barreras de idioma.<br><br>**AV2**<br>Al definir las alertas de monitoreo consideré el impacto económico de una caída sobre las MYPEs que esperan su desembolso y los inversionistas con fondos comprometidos, por lo que clasifiqué como críticas las alertas de disponibilidad.<br><br>**TB2**<br>En el shareback propuse retirar los feature flags de los experimentos comprobados, considerando que el código muerto aumenta el costo de mantenimiento y el riesgo de activar por error una variante descartada.<br><br>**Amaro Villar, Anjali**<br>**AV1**<br>_Investigué cómo YieldLabs puede mejorar la accesibilidad tecnológica en la comunidad, analizando su viabilidad económica y asegurando que el producto final sea socialmente inclusivo._<br><br>**TB1**<br>Evalué el impacto económico que tendría una caída del servicio sobre las MYPEs que esperan liquidez y los inversionistas con fondos comprometidos, y por ello incorporé al despliegue la verificación de salud y el rollback automático. Elegí herramientas sin costo para repositorios públicos (GitHub Actions y GitHub Container Registry), lo que hace sostenible el pipeline para una startup en etapa temprana.<br><br>**AV2**<br>En el cálculo de escala elegí una potencia estadística de 80 % considerando el volumen limitado de usuarios de una startup en etapa temprana, equilibrando el rigor de los resultados con el tiempo que los usuarios esperan una mejora.<br><br>**TB2**<br>En el análisis de resultados recomendé repetir E2 con una muestra recalculada en lugar de declararlo exitoso o fallido, porque la tasa base real era distinta de la estimada; y en la Matriz de Evaluación Ética y de Impacto evalué el impacto económico, social y ambiental de la plataforma.<br><br>**García Bernal, Daniela**<br>**AV1**<br>Participé en la elaboración del análisis de competidores, las estrategias de diferenciación y la definición del Ubiquitous Language.<br><br>**TB1**<br>Incorporé la verificación posterior al despliegue como etapa del pipeline de producción, considerando que una falla no detectada afectaría directamente a las MYPEs e inversionistas que dependen de la plataforma para su liquidez y sus ahorros.<br><br>**AV2**<br>En las entrevistas de validación identifiqué que las MYPEs sin experiencia en factoring no comprenden la TCEA, lo que llevó a priorizar la explicación del costo del financiamiento en lenguaje simple (US21), para que cada empresario tome una decisión informada.<br><br>**TB2**<br>En las entrevistas de cierre identifiqué que las MYPEs revisan WhatsApp más que el correo durante la jornada, lo que dio origen a la pregunta Q9 para que el aviso de aprobación llegue por el canal que realmente usan.<br><br>**Pillaca Vidal, Luis Angel**<br>**AV1**<br>_Evalué el impacto de YieldLabs, considerando cómo nuestra plataforma puede optimizar recursos y promover beneficios económicos y sociales para nuestros futuros usuarios._<br><br>**TB1**<br>Las validaciones automáticas de facturas que implementé (facturas vencidas, totales que no cuadran o emisor igual al pagador) reducen el riesgo de fraude y de pérdidas para los inversionistas minoristas, lo que contribuye a la confianza en el financiamiento alternativo para las MYPEs en el Perú.<br><br>**AV2**<br>En el To-Be Product Backlog prioricé las historias que reducen barreras para los usuarios con menos experiencia financiera, como la explicación de la oferta y el monto mínimo de inversión visible, favoreciendo la inclusión de MYPEs e inversionistas minoristas.<br><br>**TB2**<br>A partir del resultado de E8 propuse reformular la pregunta verde hacia un impacto cuantificado y verificable, para que el Factoring Verde no dependa de una etiqueta que podría leerse como greenwashing. | **AV1**<br>_Se reconoció el impacto socioeconómico y ambiental positivo de nuestra solución de software._<br><br>**TB1**<br>Automatizar la validación de facturas y el despliegue con verificación y rollback reduce los riesgos económicos para MYPEs e inversionistas, y el uso de herramientas sin costo hace viable sostener estas prácticas en una startup, lo que favorece la inclusión financiera de las MYPEs.<br><br>**AV2**<br>Las decisiones de esta entrega se basaron en evidencia de los usuarios: hacer transparente el costo del financiamiento y claros los montos mínimos favorece decisiones financieras informadas de MYPEs e inversionistas minoristas, y el monitoreo reduce el impacto económico de una falla del servicio.<br><br>**TB2**<br>Los resultados del TB2 muestran que explicar el costo, la causa y el riesgo mejora las decisiones de MYPEs e inversionistas. Los experimentos no comprobados (E2 y E8) se convirtieron en nuevas preguntas en lugar de descartarse, y la Matriz de Evaluación Ética y de Impacto guía las siguientes decisiones del producto. |
 
 <hr class="page-break">
 
@@ -3867,7 +3898,7 @@ En esta sección se presentan las pruebas funcionales realizadas sobre las princ
 
 ## 6.2. Static testing & Verification
 
-En esta sección se presentan las actividades de verificación estática aplicadas sobre el código fuente de Vankoo, es decir, aquellas que evalúan el código sin ejecutarlo. El objetivo es comprobar que cada repositorio de la organización **yieldlabshq** respeta las convenciones definidas en la sección 5.1.3, detectar defectos de calidad antes de que lleguen a producción e identificar riesgos de seguridad en el código y en sus dependencias.
+En esta sección se presentan las actividades de verificación estática aplicadas sobre el código fuente de Vankoo, es decir, aquellas que evalúan el código sin ejecutarlo. El objetivo es comprobar que cada repositorio de la organización **yieldlabshq** respeta las convenciones de código definidas por el equipo, detectar defectos de calidad antes de que lleguen a producción e identificar riesgos de seguridad en el código y en sus dependencias.
 
 ### 6.2.1. Static Code Analysis
 
@@ -3883,13 +3914,13 @@ El análisis estático se aplica por lenguaje, aprovechando las herramientas nat
 
 #### 6.2.1.1. Coding standard & Code conventions
 
-Las convenciones de la sección 5.1.3 se verifican de forma automática en los proyectos TypeScript y de forma manual, durante la revisión de Pull Requests, en el resto.
+Las convenciones de código del equipo se verifican de forma automática en los proyectos TypeScript y de forma manual, durante la revisión de Pull Requests, en el resto.
 
 **Configuración aplicada**
 
 * **Web SPA de la Mype (`vankoo-mype-web`):** `eslint.config.js` extiende las reglas recomendadas de JavaScript, `typescript-eslint`, `react-hooks` (uso correcto de hooks y dependencias de efectos) y `react-refresh`. Se excluyen `dist` y el material de referencia que no es código de la aplicación, y la regla `react-refresh/only-export-components` se desactiva solo en `src/components/ui/**`, porque esos componentes los genera shadcn/ui. Además, `tsconfig.app.json` activa `noUnusedLocals` y `noUnusedParameters`, de modo que `pnpm build` (`tsc -b && vite build`) falla ante variables o parámetros sin uso.
 * **Profile Service (`vankoo-profile-service`):** `eslint.config.mjs` usa `tseslint.configs.recommendedTypeChecked`, que analiza el código con información de tipos, e integra Prettier mediante `eslint-plugin-prettier`. El formato queda fijado en `.prettierrc` (comillas simples y coma final) y la regla `prettier/prettier` trata como error cualquier desviación. Las reglas `no-floating-promises` y `no-unsafe-argument` se mantienen como advertencia.
-* **Java, C# y Kotlin:** la nomenclatura (camelCase / PascalCase), la organización por capas DDD y el uso de `record` / `sealed record` para Value Objects se verifican en la revisión de cada Pull Request (sección 6.2.2). En .NET, el compilador emite advertencias de nulabilidad gracias a `<Nullable>enable</Nullable>`.
+* **Java, C# y Kotlin:** la nomenclatura (camelCase / PascalCase), la organización por capas DDD y el uso de `record` / `sealed record` para Value Objects se verifican en la revisión de cada Pull Request. En .NET, el compilador emite advertencias de nulabilidad gracias a `<Nullable>enable</Nullable>`.
 
 **Resultados de la ejecución**
 
@@ -3947,9 +3978,9 @@ El 63 % de los hallazgos se concentra en `user-registered.subscriber.ts`, el con
 | Hash de contraseñas | `BCryptHashingService` (BCrypt) | `vankoo-iam-service` |
 | Autenticación y autorización | Spring Security + JWT (jjwt) | `vankoo-iam-service`, `vankoo-api-gateway`, `vankoo-investment-service` |
 | Validación de JWT en .NET | `Microsoft.AspNetCore.Authentication.JwtBearer` | `vankoo-invoicing-service` |
-| Punto único de entrada | API Gateway con filtro de autorización (ver 6.1.2) | `vankoo-api-gateway` |
+| Punto único de entrada | API Gateway con filtro de autorización | `vankoo-api-gateway` |
 | Secretos fuera del repositorio | `.env` en `.gitignore`, solo `.env.example` versionado; ningún `.env` real está bajo control de versiones | `vankoo-mype-web`, `vankoo-profile-service`, `vankoo-infra` |
-| Secretos en el pipeline | Credenciales de Azure como *secrets* del entorno `production` de GitHub Actions (ver 7.3.2) | Servicios desplegados |
+| Secretos en el pipeline | Credenciales de Azure como *secrets* del entorno `production` de GitHub Actions | Servicios desplegados |
 
 **Seguridad en dependencias (Software Composition Analysis)**
 
@@ -3982,7 +4013,7 @@ En la web, la columna *Paths* del reporte muestra que la vulnerabilidad crítica
 |---|---|---|
 | 1 | Mover `shadcn` a `devDependencies` en la web y actualizar las dependencias con vulnerabilidades críticas y altas del Profile Service (`pnpm update` y `pnpm.overrides` para las transitivas). | Alta |
 | 2 | Tipar el payload de `user-registered.subscriber.ts` y corregir los 19 hallazgos de ESLint del Profile Service. | Alta |
-| 3 | Agregar `pnpm lint` y `pnpm audit --audit-level=high` como pasos del job *Build & Test* (7.1.2), para que el pipeline falle ante nuevos hallazgos. | Media |
+| 3 | Agregar `pnpm lint` y `pnpm audit --audit-level=high` como pasos del job *Build & Test*, para que el pipeline falle ante nuevos hallazgos. | Media |
 | 4 | Incorporar SonarQube Cloud sobre los repositorios Java, .NET y Kotlin, que hoy no tienen un analizador dedicado. | Media |
 | 5 | Activar Dependabot en la organización yieldlabshq para recibir Pull Requests automáticos de actualización de seguridad. | Baja |
 
@@ -3995,9 +4026,9 @@ La revisión de código se realiza sobre Pull Requests siguiendo GitFlow: cada c
 Antes de fusionar un Pull Request, se verifica:
 
 1. El nombre de la rama sigue GitFlow (`feature/*`, `fix/*`, `release/*`) y los commits siguen Conventional Commits.
-2. El código respeta las convenciones de la sección 5.1.3 para su lenguaje.
-3. El check de CI (*Build & Test*) termina en verde, en los repositorios que ya lo tienen (7.1).
-4. Los cambios de dominio incluyen sus pruebas unitarias o escenarios BDD (6.1).
+2. El código respeta las convenciones de código del equipo para su lenguaje.
+3. El check de CI (*Build & Test*) termina en verde, en los repositorios que ya lo tienen.
+4. Los cambios de dominio incluyen sus pruebas unitarias o escenarios BDD.
 5. No se versionan secretos ni archivos `.env`.
 6. La descripción del Pull Request indica qué User Story o tarea atiende.
 
@@ -4019,13 +4050,13 @@ Antes de fusionar un Pull Request, se verifica:
 **Hallazgos de la revisión**
 
 * Los tres Pull Requests `fix/*` del Invoicing Service (#4, #5 y #6) se originaron en problemas detectados al revisar la ejecución del pipeline: la configuración del entorno del smoke test, el registro de la instancia en Eureka y la etiqueta de User Story en los feature files de BDD.
-* La revisión estática de esta entrega (6.2.1) identificó los hallazgos de ESLint y las vulnerabilidades de dependencias del Profile Service y de la web, que se registran como tareas en el plan de mejora.
+* La revisión estática de esta entrega identificó los hallazgos de ESLint y las vulnerabilidades de dependencias del Profile Service y de la web, que se registran como tareas en el plan de mejora.
 
 **Oportunidad de mejora:** en esta versión, cada Pull Request fue fusionado por su autor, y la revisión se apoyó en el checklist y en el check de CI, sin una aprobación formal registrada en GitHub. Para el siguiente sprint se activará una regla de protección en `develop` y `main` que exija al menos una aprobación de otro integrante y el check de CI en verde antes de fusionar.
 
 ## 6.3. Validation Interviews
 
-Las entrevistas de validación tienen como objetivo comprobar, con usuarios de cada segmento objetivo, que las funcionalidades implementadas en la aplicación web de la MYPE y en la aplicación móvil del inversionista resuelven las necesidades identificadas en el Capítulo II. A diferencia de las entrevistas de descubrimiento (2.2), estas sesiones se centran en el uso del producto desplegado: el participante ejecuta tareas concretas, ligadas a las User Stories, mientras el entrevistador observa y registra el resultado.
+Las entrevistas de validación tienen como objetivo comprobar, con usuarios de cada segmento objetivo, que las funcionalidades implementadas en la aplicación web de la MYPE y en la aplicación móvil del inversionista resuelven las necesidades identificadas en el Capítulo II. A diferencia de las entrevistas de descubrimiento, estas sesiones se centran en el uso del producto desplegado: el participante ejecuta tareas concretas, ligadas a las User Stories, mientras el entrevistador observa y registra el resultado.
 
 ### 6.3.1. Diseño de Entrevistas
 
@@ -4033,14 +4064,14 @@ Las entrevistas de validación tienen como objetivo comprobar, con usuarios de c
 
 1. Verificar que el participante completa sin ayuda los flujos principales de su segmento.
 2. Medir la facilidad percibida de cada tarea.
-3. Identificar problemas de usabilidad y de comprensión que alimenten la evaluación heurística (6.3.3) y la auditoría (6.4).
+3. Identificar problemas de usabilidad y de comprensión que alimenten la evaluación heurística y la auditoría.
 4. Validar la propuesta de valor: si el participante usaría Vankoo y qué lo haría dudar.
 
 **Participantes y modalidad**
 
 | Aspecto | Detalle |
 |---|---|
-| Participantes | 3 por segmento (6 en total): los mismos participantes de las entrevistas de descubrimiento (2.2.2), lo que permite contrastar sus necesidades iniciales con el uso real del producto |
+| Participantes | 3 por segmento (6 en total): los mismos participantes de las entrevistas de descubrimiento, lo que permite contrastar sus necesidades iniciales con el uso real del producto |
 | Modalidad | Remota por Google Meet, con pantalla compartida y grabación |
 | Duración | Entre 12 y 18 minutos por sesión |
 | Producto evaluado | Segmento MYPE: aplicación web (React). Segmento Inversionista: aplicación móvil Android (APK distribuido a testers) |
@@ -4207,14 +4238,14 @@ Las entrevistas de validación tienen como objetivo comprobar, con usuarios de c
 
 ### 6.3.3. Evaluaciones según heurísticas
 
-A partir de lo observado en las entrevistas, el equipo evaluó cada aplicación frente a las 10 heurísticas de usabilidad de Nielsen. Cada heurística se califica como **Cumple**, **Cumple parcialmente** o **No cumple**. Los problemas concretos, con su severidad y su recomendación, se detallan en la auditoría (6.4.1.3).
+A partir de lo observado en las entrevistas, el equipo evaluó cada aplicación frente a las 10 heurísticas de usabilidad de Nielsen. Cada heurística se califica como **Cumple**, **Cumple parcialmente** o **No cumple**. Los problemas concretos, con su severidad y su recomendación, se detallan en la auditoría.
 
 | # | Heurística | Web MYPE | Móvil Inversionista | Evidencia |
 |---|---|---|---|---|
 | 1 | Visibilidad del estado del sistema | Cumple parcialmente | Cumple parcialmente | El riel de progreso de la factura muestra los cinco hitos, pero "Leyendo datos" no indica tiempo estimado. En móvil, el estado "pendiente" tras la recarga no confirma si el pago llegó. |
 | 2 | Relación entre el sistema y el mundo real | Cumple parcialmente | Cumple | La web muestra TCEA, descuento y comisión sin explicarlos. En móvil, el rendimiento se expresa en soles y en TEA, que los inversionistas entendieron. |
 | 3 | Control y libertad del usuario | Cumple | Cumple | Ambas aplicaciones permiten volver atrás y cancelar los diálogos de aceptación y de inversión antes de confirmar. |
-| 4 | Consistencia y estándares | Cumple | Cumple | Los estados usan los mismos nombres y colores en el listado y en el detalle; ambas aplicaciones respetan la guía de estilos (4.1). |
+| 4 | Consistencia y estándares | Cumple | Cumple | Los estados usan los mismos nombres y colores en el listado y en el detalle; ambas aplicaciones respetan la guía de estilos. |
 | 5 | Prevención de errores | Cumple parcialmente | Cumple parcialmente | La validez de la oferta se muestra como texto y pasa desapercibida. En móvil, el mínimo de S/ 50 solo aparece al confirmar. |
 | 6 | Reconocer antes que recordar | Cumple parcialmente | Cumple | La oferta está dentro del detalle de la factura y no se anuncia desde el listado. |
 | 7 | Flexibilidad y eficiencia de uso | Cumple | Cumple parcialmente | El mercado tiene filtros (Todas, Verdes, Vencen pronto), pero no permite ordenar por TEA ni por plazo. |
@@ -4251,7 +4282,7 @@ La auditoría se realizó sobre el propio producto del equipo, como **auditoría
 
 | Fecha | Actividad | Responsables |
 |---|---|---|
-| 06/11/2026 – 09/11/2026 | Entrevistas de validación (6.3.2) | Todo el equipo |
+| 06/11/2026 – 09/11/2026 | Entrevistas de validación | Todo el equipo |
 | 09/11/2026 | Definición de tareas, escala de severidad y asignación de módulos | Todo el equipo |
 | 10/11/2026 | Evaluación individual de cada módulo | Cada auditor |
 | 10/11/2026 | Consolidación de hallazgos y asignación de severidad | Todo el equipo |
@@ -4303,7 +4334,7 @@ La auditoría se realizó sobre el propio producto del equipo, como **auditoría
 
 * **Severidad:** 3
 * **Heurística violada:** Usability – Ayudar a reconocer, diagnosticar y recuperarse de errores
-* **Problema:** cuando la validación de consistencia detecta una diferencia en los datos de la factura, el riel de progreso muestra la alerta "Requiere revisión", pero no indica qué campo falló ni qué debe hacer la MYPE. En "No elegible" tampoco se informa el motivo. En la entrevista 2 (6.3.2), el entrevistado no supo cómo continuar.
+* **Problema:** cuando la validación de consistencia detecta una diferencia en los datos de la factura, el riel de progreso muestra la alerta "Requiere revisión", pero no indica qué campo falló ni qué debe hacer la MYPE. En "No elegible" tampoco se informa el motivo. En la entrevista 2, el entrevistado no supo cómo continuar.
 
 ![Alerta "Requiere revisión" en el detalle de la factura (problema #1).](./assets/cap6-verification-validation/audit/auditoria-01-requiere-revision.png)
 
@@ -4391,15 +4422,15 @@ La auditoría se realizó sobre el propio producto del equipo, como **auditoría
 
 ### 7.1.1. Tools and Practices
 
-Para garantizar la calidad continua del código, el equipo implementa un flujo de Integración Continua (CI) automatizado: cada push y cada Pull Request hacia `develop` o `main` compila el proyecto y ejecuta su suite de pruebas completa. El CI es la primera etapa del pipeline de cada repositorio, definido en el archivo `.github/workflows/pipeline.yml`, que continúa con la entrega (7.2) y el despliegue (7.3).
+Para garantizar la calidad continua del código, el equipo implementa un flujo de Integración Continua (CI) automatizado: cada push y cada Pull Request hacia `develop` o `main` compila el proyecto y ejecuta su suite de pruebas completa. El CI es la primera etapa del pipeline de cada repositorio, definido en el archivo `.github/workflows/pipeline.yml`, que continúa con la entrega y el despliegue.
 
 | Herramienta | Uso en Continuous Integration |
 |---|---|
 | **GitHub Actions** | Motor de automatización integrado en GitHub. Ejecuta el job *Build & Test* en un runner `ubuntu-latest` en cada evento de código. |
 | **Java 25 (Temurin) + Maven Wrapper** | Compilación y ejecución de pruebas del API Gateway con `./mvnw -B verify`. La caché de dependencias de Maven acelera las ejecuciones sucesivas. |
-| **JUnit 5 + Mockito** | Pruebas unitarias del API Gateway (6.1.1 y 6.1.2). |
+| **JUnit 5 + Mockito** | Pruebas unitarias del API Gateway. |
 | **.NET 10 SDK** | Restauración, compilación en modo Release y ejecución de pruebas del Invoicing Service. |
-| **xUnit + Reqnroll** | Pruebas unitarias y escenarios BDD en Gherkin del Invoicing Service (6.1.1 y 6.1.3). |
+| **xUnit + Reqnroll** | Pruebas unitarias y escenarios BDD en Gherkin del Invoicing Service. |
 | **Artifacts de GitHub Actions** | Conservación de los reportes de pruebas (Surefire en Java, TRX en .NET) de cada ejecución. |
 
 Prácticas aplicadas:
@@ -4515,7 +4546,7 @@ Tras fusionar el Pull Request, el push a `develop` del API Gateway ejecutó el p
 
 ## 7.2. Continuous Delivery
 
-Continuous Delivery extiende el flujo de Integración Continua descrito en la sección 7.1. Una vez que el código compila y sus pruebas pasan, el pipeline empaqueta el servicio en una imagen Docker y lo deja listo para desplegarse. El paso final a producción permanece bajo aprobación manual del equipo.
+Continuous Delivery extiende el flujo de Integración Continua. Una vez que el código compila y sus pruebas pasan, el pipeline empaqueta el servicio en una imagen Docker y lo deja listo para desplegarse. El paso final a producción permanece bajo aprobación manual del equipo.
 
 
 ### 7.2.1. Tools and Practices
@@ -4556,27 +4587,27 @@ El pipeline de entrega se organiza en etapas encadenadas: cada una solo se ejecu
 | 5. Despliegue manual | Con la aprobación, se despliega la versión validada con el perfil `prod` . | GitHub Actions, Docker |
 | 6. Monitoreo y feedback | Se observa el estado del servicio, por ejemplo con el healthcheck de la imagen, y los resultados alimentan el siguiente ciclo. | Docker healthcheck |
 
-La configuración propuesta del flujo reutiliza el job de pruebas de la sección 7.1, agrega la construcción de la imagen y deja el despliegue detrás de un entorno `production` que exige aprobación manual:
+La configuración propuesta del flujo reutiliza el job de pruebas de la integración continua, agrega la construcción de la imagen y deja el despliegue detrás de un entorno `production` que exige aprobación manual:
 
 ## 7.3. Continuous Deployment
 
 ### 7.3.1. Tools and Practices
 
-Continuous Deployment es el último tramo del pipeline de Vankoo: todo cambio que llega a la rama `main` y supera las etapas de integración (7.1) y entrega (7.2) se despliega a producción de forma automática, sin una aprobación manual intermedia. A diferencia de Continuous Delivery, donde el paso a producción queda listo pero lo dispara una persona, aquí la decisión la toman los controles automáticos del pipeline. Por ello, la confianza en el despliegue descansa en las pruebas descritas en el Capítulo VI y en las verificaciones posteriores al despliegue.
+Continuous Deployment es el último tramo del pipeline de Vankoo: todo cambio que llega a la rama `main` y supera las etapas de integración y entrega se despliega a producción de forma automática, sin una aprobación manual intermedia. A diferencia de Continuous Delivery, donde el paso a producción queda listo pero lo dispara una persona, aquí la decisión la toman los controles automáticos del pipeline. Por ello, la confianza en el despliegue descansa en las pruebas descritas en el Capítulo VI y en las verificaciones posteriores al despliegue.
 
 #### 1. Herramientas
 
 | Herramienta | Uso en Continuous Deployment | Productos |
 |---|---|---|
-| **GitHub Actions** | Ejecuta el job *Deploy to Production* del archivo `.github/workflows/pipeline.yml`, que se dispara con cada push a `main` después de los jobs de CI (7.1) y entrega (7.2). | Todos |
+| **GitHub Actions** | Ejecuta el job *Deploy to Production* del archivo `.github/workflows/pipeline.yml`, que se dispara con cada push a `main` después de los jobs de CI y entrega. | Todos |
 | **GitHub Environments & Secrets** | Entorno `production` de cada repositorio. Guarda como secretos `AZURE_CREDENTIALS` (Service Principal de Azure) y `PRODUCTION_ENV` (variables de producción del servicio, como `JWT_SECRET`, credenciales de base de datos, claves de Stripe y de Azure OCR), y como variables `AZURE_RESOURCE_GROUP` y `AZURE_DNS_LABEL`. Los repositorios solo contienen archivos `.env.example` de referencia, nunca valores reales. | Todos |
 | **Docker** | Cada microservicio cuenta con un `Dockerfile` multi-stage; la imagen resultante es el artefacto que se despliega. | IAM, Profile, Invoicing, Investment, Finance, API Gateway, Discovery Server |
 | **GitHub Container Registry (GHCR)** | Registro de las imágenes versionadas que publica la etapa de entrega. La etiqueta `production` señala la última versión que superó la verificación en producción. | Backend |
 | **Azure CLI + `azure/login`** | Autenticación con el Service Principal y creación o actualización del contenedor con `az container create`. | Backend |
-| **Azure Container Instances (ACI)** | Entorno de ejecución en producción de los contenedores del backend (ver 5.1.4). | Backend |
+| **Azure Container Instances (ACI)** | Entorno de ejecución en producción de los contenedores del backend. | Backend |
 | **Netlify** | Despliegue automático desde `main` con publicación atómica y rollback instantáneo a un despliegue anterior. El Landing Page ya se publica en [vankoo-landing-page.netlify.app](https://vankoo-landing-page.netlify.app). | Landing Page, Web App de la MYPE |
 | **Firebase App Distribution** | Distribución automática de cada build Android a los testers del equipo y a usuarios de validación. | App móvil del Inversionista |
-| **Google Play Console** | Canal de producción de la app Android (ver 5.1.4). | App móvil del Inversionista |
+| **Google Play Console** | Canal de producción de la app Android. | App móvil del Inversionista |
 
 ![Imagen del API Gateway publicada en GitHub Container Registry](assets/cap7-devops-practices/ghcr-gateway-image.png)
 
@@ -4605,7 +4636,7 @@ Continuous Deployment es el último tramo del pipeline de Vankoo: todo cambio qu
 
 **Rollback ante fallos.** Cuando una versión supera la verificación, el pipeline le asigna la etiqueta `production` en GHCR. Si la verificación de una versión nueva falla, el mismo job vuelve a desplegar la imagen con la etiqueta `production`, es decir, la última versión que funcionó. En Netlify se restaura el despliegue previo, que queda publicado de inmediato.
 
-**Controles automáticos en lugar de aprobaciones manuales.** Para que el despliegue sin intervención sea seguro, `main` se protege para aceptar cambios solo por Pull Request con el pipeline de CI en verde, y las pruebas unitarias, de integración, BDD y de sistema (6.1.1 a 6.1.4) deben haber pasado en las etapas anteriores.
+**Controles automáticos en lugar de aprobaciones manuales.** Para que el despliegue sin intervención sea seguro, `main` se protege para aceptar cambios solo por Pull Request con el pipeline de CI en verde, y las pruebas unitarias, de integración, BDD y de sistema deben haber pasado en las etapas anteriores.
 
 **Excepción de la app móvil.** La publicación en Google Play pasa por la revisión de Google, por lo que no puede ser completamente automática. El despliegue continuo de la app llega hasta Firebase App Distribution, donde cada build queda disponible para los testers; la promoción al canal de producción de Google Play se realiza al liberar una versión.
 
@@ -4721,12 +4752,12 @@ En conjunto, estas etapas permiten estructurar el proceso mediante el cual una m
 
 #### Implementación en el pipeline
 
-Las etapas anteriores se implementan en el job *Deploy to Production* del archivo `.github/workflows/pipeline.yml`, configurado en los repositorios [vankoo-api-gateway](https://github.com/yieldlabshq/vankoo-api-gateway/blob/develop/.github/workflows/pipeline.yml) y [vankoo-invoicing-service](https://github.com/yieldlabshq/vankoo-invoicing-service/blob/develop/.github/workflows/pipeline.yml). El job se ejecuta solo en los push a `main` y depende de que los jobs de CI (7.1) y de entrega (7.2) hayan terminado con éxito, por lo que las etapas de obtención del código, preparación del entorno, dependencias, build, validación y generación del artefacto ya están cubiertas cuando comienza.
+Las etapas anteriores se implementan en el job *Deploy to Production* del archivo `.github/workflows/pipeline.yml`, configurado en los repositorios [vankoo-api-gateway](https://github.com/yieldlabshq/vankoo-api-gateway/blob/develop/.github/workflows/pipeline.yml) y [vankoo-invoicing-service](https://github.com/yieldlabshq/vankoo-invoicing-service/blob/develop/.github/workflows/pipeline.yml). El job se ejecuta solo en los push a `main` y depende de que los jobs de CI y de entrega hayan terminado con éxito, por lo que las etapas de obtención del código, preparación del entorno, dependencias, build, validación y generación del artefacto ya están cubiertas cuando comienza.
 
 | Etapa del pipeline | Implementación |
 |---|---|
-| Source Code Retrieval, Environment Preparation, Dependency Installation y Build | Job *Build & Test* (7.1): `actions/checkout`, `actions/setup-java` o `actions/setup-dotnet`, `./mvnw -B verify` o `dotnet restore` y `dotnet build`. |
-| Validation Before Deployment | Suite de pruebas del job *Build & Test* (6.1.1 a 6.1.3) y smoke test de la imagen en el job *Build, Validate & Publish Image*, que la ejecuta como contenedor y verifica su endpoint de salud antes de publicarla. |
+| Source Code Retrieval, Environment Preparation, Dependency Installation y Build | Job *Build & Test*: `actions/checkout`, `actions/setup-java` o `actions/setup-dotnet`, `./mvnw -B verify` o `dotnet restore` y `dotnet build`. |
+| Validation Before Deployment | Suite de pruebas del job *Build & Test* y smoke test de la imagen en el job *Build, Validate & Publish Image*, que la ejecuta como contenedor y verifica su endpoint de salud antes de publicarla. |
 | Deployment Artifact Generation | Imagen Docker publicada en GHCR por el job *Build, Validate & Publish Image* como `ghcr.io/yieldlabshq/<servicio>:sha-xxxxxxx`. |
 | Production Deployment | Paso *Deploy container to Azure Container Instances*: `az container create` con la imagen del commit y las variables de `PRODUCTION_ENV`. |
 | Post-Deployment Verification | Paso *Verify deployment health*: consulta el endpoint de readiness del servicio desplegado hasta 40 veces, cada 6 segundos. |
@@ -4815,7 +4846,7 @@ El primer paso del job comprueba que el entorno `production` tenga configuradas 
 
 ## 7.4. Continuous Monitoring
 
-El monitoreo continuo cierra el ciclo DevOps de Vankoo: una vez desplegado cada componente (7.3), el equipo necesita saber si sigue disponible, si sus dependencias responden y si su comportamiento cambia después de una nueva versión. Además, como el Capítulo VIII plantea experimentos sobre el producto en producción, el monitoreo técnico se complementa con la recolección de métricas de uso definida en el tracking plan (8.2.8).
+El monitoreo continuo cierra el ciclo DevOps de Vankoo: una vez desplegado cada componente, el equipo necesita saber si sigue disponible, si sus dependencias responden y si su comportamiento cambia después de una nueva versión. Además, como el Capítulo VIII plantea experimentos sobre el producto en producción, el monitoreo técnico se complementa con la recolección de métricas de uso definida en el tracking plan de experimentos.
 
 ### 7.4.1. Tools and Practices
 
@@ -4826,7 +4857,7 @@ El monitoreo continuo cierra el ciclo DevOps de Vankoo: una vez desplegado cada 
 | **Docker Compose healthchecks** | Cada contenedor del entorno local define su `healthcheck`, y los servicios dependientes esperan a que sus dependencias estén sanas antes de iniciar. | Implementado |
 | **Eureka Dashboard** | Muestra qué instancias de cada microservicio están registradas y activas. | Implementado |
 | **Azure Monitor (métricas de ACI)** | Métricas nativas de CPU, memoria y red de cada contenedor desplegado en Azure Container Instances. | Disponible por defecto |
-| **GitHub Actions** | Verificación post-despliegue contra el endpoint de readiness (7.3.2) y notificación por correo cuando un workflow falla. | Implementado |
+| **GitHub Actions** | Verificación post-despliegue contra el endpoint de readiness y notificación por correo cuando un workflow falla. | Implementado |
 | **Netlify** | Estado de cada despliegue de la Landing Page y de la web de la MYPE, con historial para restaurar versiones. | Implementado |
 | **Azure Monitor Alerts + Action Groups** | Reglas de alerta sobre métricas y disponibilidad, con envío de notificaciones. | Planificado |
 | **Firebase Crashlytics** | Reporte de fallos de la aplicación móvil del inversionista en los dispositivos de los testers. | Planificado |
@@ -4848,7 +4879,7 @@ El pipeline de monitoreo recoge señales en tres niveles:
 | Servicio | Estado de salud (`UP` / `DOWN`, `Healthy` / `Degraded` / `Unhealthy`) | `/actuator/health`, `/health/ready` | Cada minuto (sonda de disponibilidad) |
 | Servicio | Instancias registradas en el Discovery Server | Eureka | Cada 30 segundos (heartbeat de Eureka) |
 | Entrega | Resultado de build, pruebas y despliegue | GitHub Actions, Netlify | En cada ejecución del pipeline |
-| Producto | Eventos de uso definidos en el tracking plan | Google Analytics 4 / Firebase Analytics (8.2.8) | En tiempo real |
+| Producto | Eventos de uso definidos en el tracking plan | Google Analytics 4 / Firebase Analytics | En tiempo real |
 
 **Flujo del pipeline de monitoreo**
 
@@ -4885,7 +4916,7 @@ Las alertas críticas y altas se configuran como reglas de Azure Monitor sobre l
 
 **Contenido de cada notificación:** servicio afectado, condición que disparó la alerta, hora de inicio, enlace al recurso en Azure o a la ejecución en GitHub Actions y acción sugerida (por ejemplo, revisar los logs del contenedor o redesplegar la imagen `production`).
 
-**Gestión de la respuesta:** el integrante responsable del bounded context afectado confirma la alerta en el canal del equipo, la atiende y comunica cuando se resuelve. Si la causa es un despliegue reciente, se aplica el rollback definido en 7.3.1.
+**Gestión de la respuesta:** el integrante responsable del bounded context afectado confirma la alerta en el canal del equipo, la atiende y comunica cuando se resuelve. Si la causa es un despliegue reciente, se aplica el rollback: se vuelve a desplegar la imagen anterior etiquetada como `production`.
 
 <hr class="page-break">
 
@@ -4905,11 +4936,11 @@ Al cierre del Avance 2, Vankoo cuenta con la versión **v1.0.0** desplegada:
 | Aplicación web de la MYPE | Registro, inicio de sesión, carga de facturas con OCR, seguimiento de estados, revisión y aceptación de la oferta (US05, US06, US11 – US15). |
 | Aplicación móvil del inversionista | Registro, inicio de sesión, billetera, recarga con Stripe, mercado con filtros, detalle de subasta e inversión (US08, US09, US16 – US20). |
 | Backend | Microservicios IAM, Profile, Invoicing, Investment y Finance, detrás de un API Gateway y un Discovery Server, desplegados en Azure (TS01 – TS08). |
-| Calidad y DevOps | Pruebas unitarias, de integración, BDD y de sistema (6.1); análisis estático (6.2); pipelines de CI/CD (7.1 – 7.3) y monitoreo (7.4). |
+| Calidad y DevOps | Pruebas unitarias, de integración, BDD y de sistema; análisis estático con ESLint y pnpm audit; pipeline de CI/CD en GitHub Actions y health checks de liveness y readiness en cada servicio. |
 
-**Lo que se sabe hoy.** Las entrevistas de validación (6.3) muestran que los flujos principales funcionan: 28 de 30 tareas se completaron sin ayuda. Las tareas con menor facilidad percibida fueron la revisión de la oferta en la web (SEQ 4.7) y la recarga en el móvil (SEQ 5.0). La auditoría (6.4.1) registró 7 problemas, 2 de ellos de severidad 3.
+**Lo que se sabe hoy.** En las entrevistas de validación, los seis participantes completaron 28 de 30 tareas sin ayuda. Las tareas con menor facilidad percibida fueron la revisión de la oferta en la web (SEQ 4.7 sobre 7) y la recarga en el móvil (SEQ 5.0 sobre 7). La auditoría de experiencia de usuario registró 7 problemas, 2 de ellos de severidad 3: la falta de explicación de los estados "Requiere revisión" y "No elegible", y la falta de explicación de la TCEA, el descuento y la comisión.
 
-**Lo que no se sabe todavía.** Ninguna de las hipótesis del Lean UX Process (1.2.2.3) se ha medido con usuarios reales en producción. El producto no registra eventos de uso, por lo que hoy no se puede saber cuántas MYPEs aceptan la oferta, cuánto tardan en hacerlo ni cuántos inversionistas pasan de ver una subasta a invertir.
+**Lo que no se sabe todavía.** Ninguna de las hipótesis planteadas al inicio del proyecto, como la del tiempo de carga de facturas o la de velocidad de fondeo, se ha medido con usuarios. Tampoco se sabe si los cambios que proponen las entrevistas y la auditoría mejoran realmente el comportamiento de los usuarios. Los experimentos de este capítulo se diseñan para comprobarse antes del Trabajo Final (TB2, semana 15).
 
 ### 8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims
 
@@ -4917,29 +4948,37 @@ Al cierre del Avance 2, Vankoo cuenta con la versión **v1.0.0** desplegada:
 
 | ID | Supuesto | Origen |
 |---|---|---|
-| A1 | La MYPE acepta la oferta si entiende cuánto le cuesta el adelanto. | Lean UX Business Assumption 4; entrevistas 6.3 |
-| A2 | El inversionista invierte con más frecuencia si puede comparar oportunidades por rentabilidad. | Lean UX User Assumption 3; entrevista 4 |
-| A3 | La incertidumbre al volver de la página de pago provoca reintentos y abandono de la recarga. | Entrevista 5 (6.3.2) |
-| A4 | Las facturas verdes se fondean más rápido que las convencionales. | Lean UX Hypothesis 05 |
+| A1 | La MYPE acepta la oferta si entiende cuánto le cuesta el adelanto. | Supuesto de negocio del Lean UX: el cliente valora una evaluación justa y comisiones claras; entrevistas de validación 1 y 3 |
+| A2 | El inversionista invierte con más seguridad si puede comparar oportunidades por rentabilidad y plazo. | Supuesto de usuario del Lean UX sobre el marketplace con niveles de riesgo claros; entrevista de validación 4 |
+| A3 | La incertidumbre al volver de la página de pago provoca reintentos y abandono de la recarga. | Entrevista de validación 5 |
+| A4 | Las facturas verdes se fondean más rápido que las convencionales. | Hipótesis del Lean UX sobre el modelo de Factoring Verde |
+| A5 | La MYPE abandona el proceso si la verificación de su empresa (KYC) no le indica qué documentos presentar ni en qué estado está. | Requisito de verificación KYC antes de subir facturas |
 
 **Knowledge Gaps** (lo que el equipo no sabe y necesita saber)
 
 | ID | Vacío de conocimiento |
 |---|---|
-| K1 | Qué porcentaje de las ofertas mostradas termina aceptado. |
+| K1 | Qué porcentaje de las MYPEs entiende cuánto le cuesta realmente el adelanto al ver la oferta. |
 | K2 | Cuánto tiempo pasa entre que una factura es aprobada y la MYPE revisa su oferta. |
 | K3 | Qué porcentaje de las recargas iniciadas se completa sin reintentos. |
-| K4 | Qué porcentaje de los inversionistas que abren el detalle de una subasta termina invirtiendo. |
+| K4 | Qué porcentaje de los inversionistas que abren el detalle de una subasta completa su inversión sin errores. |
+| K5 | Qué tanto entiende el inversionista lo que significa cada grado de riesgo (A, B, C) antes de invertir. |
+| K6 | Qué porcentaje de las MYPEs nuevas completa la verificación KYC sin ayuda. |
+| K7 | Cuánto pesa la certificación verde en la elección del inversionista cuando la rentabilidad y el plazo son similares. |
 
 **Ideas** (posibles cambios en el producto)
 
 | ID | Idea | Problema que atiende |
 |---|---|---|
-| I1 | Explicar la TCEA, el descuento y la comisión con ayuda contextual y un ejemplo en soles. | Auditoría #2 |
-| I2 | Enviar un correo a la MYPE cuando su factura es aprobada, con un enlace directo a la oferta. | Entrevista 2; auditoría #6 |
-| I3 | Mostrar un estado "Confirmando tu pago" con actualización automática al volver de Stripe. | Entrevista 5 |
-| I4 | Permitir ordenar el mercado por TEA y plazo, y mostrar el mínimo de inversión junto al campo de monto. | Auditoría #4 y #7 |
-| I5 | Mostrar el motivo de "Requiere revisión" y "No elegible" con una acción sugerida. | Auditoría #1 |
+| I1 | Explicar la TCEA, el descuento y la comisión con ayuda contextual y un ejemplo en soles. | La TCEA y los conceptos de la oferta no se explican (problema #2 de la auditoría) |
+| I2 | Enviar un correo a la MYPE cuando su factura es aprobada, con un enlace directo a la oferta. | La oferta no se anuncia desde el listado de facturas (problema #6); pedido de la entrevista 2 |
+| I3 | Avisar que hay una recarga en confirmación y bloquear una segunda recarga hasta que la primera se acredite. | Reintento de pago observado en la entrevista 5 |
+| I4 | Mostrar el mínimo de inversión y el restante por fondear junto al campo de monto. | El mínimo se informa recién al confirmar (problema #4) |
+| I5 | Mostrar el motivo de "Requiere revisión" y "No elegible" con una acción sugerida. | Los estados no explican la causa (problema #1) |
+| I6 | Explicar en el detalle de la subasta qué significa cada grado de riesgo y qué ocurre si el pagador se atrasa. | Los inversionistas piden reglas claras sobre el riesgo de cobro |
+| I7 | Guiar la verificación KYC de la MYPE con un asistente paso a paso y un indicador de estado. | La verificación es obligatoria antes de subir la primera factura |
+| I8 | Permitir ordenar el mercado por TEA, plazo y porcentaje fondeado. | El mercado no se puede ordenar (problema #7) |
+| I9 | Destacar en el mercado las facturas verdes y el impacto que respalda su certificación. | La certificación verde se muestra como una insignia pequeña, sin explicación |
 
 **Claims** (afirmaciones de usuarios o del mercado que deben comprobarse)
 
@@ -4952,35 +4991,35 @@ Al cierre del Avance 2, Vankoo cuenta con la versión **v1.0.0** desplegada:
 
 ### 8.1.3. Experiment-Ready Questions
 
-A partir del material anterior, se formularon preguntas que se pueden responder con un experimento medible:
+A partir del material anterior, se formularon ocho preguntas que se pueden responder con un experimento medible. Cada pregunta da origen a un experimento con el mismo número (Q1 → E1, Q2 → E2, etc.):
 
 | ID | Pregunta | Relación |
 |---|---|---|
-| Q1 | ¿Explicar los conceptos de la oferta con ayuda contextual y un ejemplo en soles aumenta la tasa de aceptación de ofertas de las MYPEs? | A1, K1, I1 |
-| Q2 | ¿Notificar por correo la aprobación de la factura aumenta la proporción de ofertas aceptadas en las primeras 48 horas? | K2, I2, C3 |
-| Q3 | ¿Mostrar un estado de confirmación del pago aumenta la proporción de recargas completadas sin reintento? | A3, K3, I3 |
-| Q4 | ¿Permitir ordenar el mercado y mostrar el mínimo de inversión aumenta la conversión de detalle de subasta a inversión? | A2, K4, I4 |
-| Q5 | ¿Mostrar el motivo de "Requiere revisión" reduce el tiempo que tarda la MYPE en corregir una factura? | I5 |
-| Q6 | ¿Las facturas etiquetadas como verdes se fondean más rápido que las convencionales? | A4 |
-| Q7 | ¿Mostrar el historial de pagos del adquirente aumenta el monto promedio invertido? | C4 |
-| Q8 | ¿Ofrecer un monto mínimo de inversión menor a S/ 50 aumenta la cantidad de inversionistas que realizan su primera inversión? | C2 |
+| Q1 | ¿Explicar los conceptos de la oferta con un ejemplo en soles aumenta la proporción de MYPEs que entienden cuánto les cuesta el adelanto? | A1, K1, I1 |
+| Q2 | ¿Avisar que hay una recarga en confirmación, y bloquear una segunda recarga mientras tanto, aumenta la proporción de recargas completadas sin pago duplicado? | A3, K3, I3 |
+| Q3 | ¿Notificar por correo la aprobación de la factura aumenta la proporción de MYPEs que revisan su oferta a tiempo? | K2, I2, C3 |
+| Q4 | ¿Mostrar el monto mínimo y el restante por fondear junto al campo de monto aumenta la proporción de inversiones completadas sin error? | A2, K4, I4 |
+| Q5 | ¿Guiar la verificación KYC con un asistente paso a paso aumenta la proporción de MYPEs que completan su verificación sin ayuda? | A5, K6, I7, C1 |
+| Q6 | ¿Mostrar el motivo de "Requiere revisión" y una acción sugerida aumenta la proporción de MYPEs que saben qué corregir en su factura? | I5 |
+| Q7 | ¿Explicar qué significa cada grado de riesgo aumenta la proporción de inversionistas que eligen una subasta acorde con el riesgo que dicen tolerar? | K5, I6 |
+| Q8 | ¿Destacar la certificación verde y su impacto aumenta la proporción de inversionistas que eligen una factura verde frente a una convencional de rentabilidad similar? | A4, K7, I9 |
 
 ### 8.1.4. Question Backlog
 
-Cada pregunta se puntuó de 1 a 5 en tres criterios: **Impacto** en el negocio, **Incertidumbre** (cuánto se desconoce la respuesta) y **Facilidad** de ejecución con el producto actual. La prioridad es la suma de los tres.
+Cada pregunta se puntuó de 1 a 5 en tres criterios: **Impacto** en el negocio, **Incertidumbre** (cuánto se desconoce la respuesta) y **Facilidad** para comprobarla antes del Trabajo Final con el producto actual. La prioridad es la suma de los tres.
 
 | Prioridad | ID | Pregunta (resumen) | Impacto | Incertidumbre | Facilidad | Puntaje |
 |---|---|---|---|---|---|---|
-| 1 | Q1 | Explicación de la oferta → aceptación | 5 | 4 | 5 | 14 |
-| 2 | Q3 | Confirmación del pago → recargas completadas | 4 | 4 | 5 | 13 |
-| 3 | Q2 | Correo de aprobación → aceptación en 48 h | 4 | 4 | 4 | 12 |
-| 4 | Q4 | Ordenar mercado y mínimo visible → conversión | 5 | 3 | 4 | 12 |
-| 5 | Q5 | Motivo de revisión → tiempo de corrección | 3 | 3 | 4 | 10 |
-| 6 | Q6 | Facturas verdes → velocidad de fondeo | 4 | 4 | 2 | 10 |
-| 7 | Q8 | Mínimo menor a S/ 50 → primera inversión | 4 | 3 | 2 | 9 |
-| 8 | Q7 | Historial del adquirente → monto invertido | 3 | 3 | 2 | 8 |
+| 1 | Q1 | Explicación de la oferta → comprensión del costo | 5 | 4 | 5 | 14 |
+| 2 | Q2 | Aviso de recarga en confirmación → recarga sin duplicado | 4 | 4 | 5 | 13 |
+| 3 | Q3 | Correo de aprobación → revisión a tiempo de la oferta | 4 | 4 | 4 | 12 |
+| 4 | Q4 | Mínimo y restante visibles → inversión sin error | 4 | 3 | 5 | 12 |
+| 5 | Q5 | Asistente KYC → verificación completa sin ayuda | 4 | 4 | 3 | 11 |
+| 6 | Q6 | Motivo de la observación → sabe qué corregir | 3 | 4 | 4 | 11 |
+| 7 | Q7 | Grado de riesgo explicado → elección acorde al riesgo | 4 | 3 | 4 | 11 |
+| 8 | Q8 | Certificación verde destacada → elección de factura verde | 3 | 4 | 3 | 10 |
 
-Las cuatro preguntas con mayor puntaje (Q1, Q3, Q2 y Q4) pasan a experimento en esta etapa. Q6, Q7 y Q8 requieren más volumen de facturas publicadas o cambios en las reglas de negocio, por lo que quedan para una siguiente iteración. Q5 se implementa directamente como mejora de usabilidad (US23), porque la auditoría ya lo identificó como un problema de severidad 3.
+Las ocho preguntas pasan a experimento y se comprueban antes del Trabajo Final. El puntaje define el orden en que se implementan sus variantes. Dos afirmaciones de los usuarios no se convirtieron en pregunta: invertir montos menores a S/ 50 (C2) y ver el historial de pagos del adquirente (C4). La primera requiere cambiar una regla de negocio y la segunda, datos históricos de pago que el producto todavía no tiene; ambas quedan como material para el siguiente ciclo.
 
 ### 8.1.5. Experiment Cards
 
@@ -4988,40 +5027,96 @@ Las cuatro preguntas con mayor puntaje (Q1, Q3, Q2 y Q4) pasan a experimento en 
 
 | Campo | Detalle |
 |---|---|
-| Pregunta | Q1: ¿Explicar los conceptos de la oferta aumenta la tasa de aceptación? |
-| Why | Dos de tres MYPEs no entendieron la TCEA; si no entienden el costo, no aceptan la oferta. |
-| What | Ayuda contextual en TCEA, descuento y comisión, más un ejemplo en soles en el panel de la oferta (US21). |
-| Hypotheses | Ver 8.2.1, H1. |
+| Pregunta | Q1: ¿Explicar los conceptos de la oferta con un ejemplo en soles aumenta la proporción de MYPEs que entienden cuánto les cuesta el adelanto? |
+| Why | En las entrevistas de validación, solo una de las tres MYPEs interpretó la TCEA sin ayuda. Si la MYPE no entiende el costo, no puede decidir si le conviene aceptar la oferta. |
+| What | Ejemplo en soles en el panel de la oferta ("Por cada S/ 1,000 de factura recibes S/ 970 hoy; el adelanto te cuesta S/ 30") y explicación desplegable de la TCEA, el descuento y la comisión (US21). |
+| Hypothesis | Creemos que explicar la TCEA, el descuento y la comisión con un ejemplo en soles hará que las MYPEs entiendan cuánto les cuesta el adelanto. Sabremos que tuvimos éxito cuando la proporción de MYPEs que responden correctamente el costo total de la oferta pase de 33 % a 80 % o más. |
+| Métrica principal | MYPEs que responden correctamente el costo total del adelanto / MYPEs que ven la oferta. |
+| Comprobación | Sesiones moderadas de la semana 14 con 40 MYPEs (20 por grupo). Resultados en el Trabajo Final. |
 | Plataforma | Aplicación web de la MYPE |
 
-**Experiment Card E2 – Confirmación del pago**
+**Experiment Card E2 – Recarga en confirmación**
 
 | Campo | Detalle |
 |---|---|
-| Pregunta | Q3: ¿Un estado de confirmación del pago aumenta las recargas completadas sin reintento? |
-| Why | El estado "pendiente" sin explicación provocó un reintento de pago en las entrevistas. |
-| What | Pantalla "Confirmando tu pago" con actualización automática y bloqueo de una segunda recarga mientras la anterior está pendiente (US24). |
-| Hypotheses | Ver 8.2.1, H2. |
+| Pregunta | Q2: ¿Avisar que hay una recarga en confirmación, y bloquear una segunda recarga mientras tanto, aumenta la proporción de recargas completadas sin pago duplicado? |
+| Why | Stripe confirma el pago a Vankoo unos segundos después de que el inversionista vuelve a la app. En la entrevista 5, la participante salió de la pantalla de espera, no vio su saldo actualizado e inició una segunda recarga. Un pago duplicado afecta la confianza del inversionista en la plataforma. |
+| What | Aviso "Tienes una recarga en confirmación" en la pantalla de recarga, con acceso al estado del pago, y bloqueo del botón Recargar mientras el pago anterior no se acredita (US24). |
+| Hypothesis | Creemos que avisar que hay una recarga en confirmación, y bloquear una segunda recarga mientras tanto, evitará que el inversionista pague dos veces. Sabremos que tuvimos éxito cuando la proporción de recargas completadas sin pago duplicado pase de 60 % a 95 % o más. |
+| Métrica principal | Recargas acreditadas sin una segunda recarga iniciada mientras la primera estaba en confirmación / recargas iniciadas. |
+| Comprobación | Sesiones moderadas de la semana 14 con 44 inversionistas (22 por grupo). Resultados en el Trabajo Final. |
 | Plataforma | Aplicación móvil del inversionista |
 
 **Experiment Card E3 – Aviso de aprobación**
 
 | Campo | Detalle |
 |---|---|
-| Pregunta | Q2: ¿Notificar la aprobación por correo aumenta las ofertas aceptadas en 48 horas? |
-| Why | La oferta tiene fecha de validez; si la MYPE no entra a revisarla a tiempo, se vence. |
-| What | Correo automático al aprobarse la factura, con el neto a recibir y un enlace directo a la oferta (US22). |
-| Hypotheses | Ver 8.2.1, H3. |
-| Plataforma | Aplicación web de la MYPE (correo) |
+| Pregunta | Q3: ¿Notificar por correo la aprobación de la factura aumenta la proporción de MYPEs que revisan su oferta a tiempo? |
+| Why | La oferta tiene fecha de validez y hoy no se anuncia: la MYPE solo ve que cambió el estado de su factura si entra a revisarla. Si no revisa la oferta a tiempo, se vence. |
+| What | Correo automático cuando la evaluación de riesgo aprueba la factura, con el aviso de que la oferta está lista y un enlace directo al detalle de la factura (US22). |
+| Hypothesis | Creemos que avisar por correo cuando la factura es aprobada hará que la MYPE revise su oferta sin tener que buscarla. Sabremos que tuvimos éxito cuando la proporción de MYPEs que abren la oferta dentro de los 5 minutos posteriores a la aprobación pase de 33 % a 80 % o más. |
+| Métrica principal | MYPEs que abren la oferta en 5 minutos o menos desde la aprobación / MYPEs con factura aprobada. |
+| Comprobación | Las mismas sesiones de la semana 14 con 40 MYPEs, asignadas de forma independiente al resto de experimentos (20 por grupo). Resultados en el Trabajo Final. |
+| Plataforma | Aplicación web de la MYPE y correo electrónico |
 
-**Experiment Card E4 – Mercado comparable**
+**Experiment Card E4 – Mínimo visible**
 
 | Campo | Detalle |
 |---|---|
-| Pregunta | Q4: ¿Ordenar el mercado y mostrar el mínimo aumenta la conversión a inversión? |
-| Why | Los inversionistas comparan por rentabilidad y plazo, y el mínimo de S/ 50 se descubre recién al confirmar. |
-| What | Selector "Ordenar por" (TEA, plazo, porcentaje fondeado) y texto de ayuda con el mínimo y el restante por fondear (US25, US26). |
-| Hypotheses | Ver 8.2.1, H4. |
+| Pregunta | Q4: ¿Mostrar el monto mínimo y el restante por fondear junto al campo de monto aumenta la proporción de inversiones completadas sin error? |
+| Why | En la versión v1.0.0, el mínimo de S/ 50 por inversión se descubre recién al confirmar: en la entrevista 6 se ingresó S/ 30 antes de conocerlo. Tampoco se indica cuánto falta para completar la subasta, por lo que un monto alto también se rechaza. |
+| What | Texto de ayuda debajo del campo de monto con el mínimo por inversión y el monto restante por fondear (US26). |
+| Hypothesis | Creemos que mostrar el mínimo y el restante por fondear antes de ingresar el monto hará que el inversionista complete su inversión sin errores. Sabremos que tuvimos éxito cuando la proporción de inversiones completadas sin error de validación pase de 60 % a 95 % o más. |
+| Métrica principal | Inversiones completadas sin error de validación / inversiones iniciadas. |
+| Comprobación | Las mismas sesiones de la semana 14 con 44 inversionistas, asignados de forma independiente al resto de experimentos (22 por grupo). Resultados en el Trabajo Final. |
+| Plataforma | Aplicación móvil del inversionista |
+
+**Experiment Card E5 – Verificación guiada**
+
+| Campo | Detalle |
+|---|---|
+| Pregunta | Q5: ¿Guiar la verificación KYC con un asistente paso a paso aumenta la proporción de MYPEs que completan su verificación sin ayuda? |
+| Why | La verificación de la empresa (KYC) es obligatoria antes de subir la primera factura, pero el formulario muestra todos los datos y documentos a la vez y no indica en qué estado está la revisión. En las entrevistas no se evaluó porque las cuentas de prueba ya estaban verificadas; sin embargo, es el primer paso de toda MYPE nueva y, si lo abandona, nunca llega a financiar una factura. |
+| What | Asistente de tres pasos (datos de la empresa, domicilio fiscal y ficha RUC) con barra de progreso, una lista de lo que falta y el estado de la revisión al terminar (US27). |
+| Hypothesis | Creemos que guiar la verificación KYC con un asistente paso a paso y un indicador de estado hará que más MYPEs completen su verificación sin ayuda. Sabremos que tuvimos éxito cuando la proporción de MYPEs que envían su verificación completa sin ayuda pase de 50 % a 90 % o más. |
+| Métrica principal | MYPEs que envían la verificación completa sin ayuda del moderador / MYPEs que inician la verificación. |
+| Comprobación | Las mismas sesiones de la semana 14 con 40 MYPEs (20 por grupo), con una cuenta nueva sin verificar para cada participante. Resultados en el Trabajo Final. |
+| Plataforma | Aplicación web de la MYPE |
+
+**Experiment Card E6 – Motivo de la observación**
+
+| Campo | Detalle |
+|---|---|
+| Pregunta | Q6: ¿Mostrar el motivo de "Requiere revisión" y una acción sugerida aumenta la proporción de MYPEs que saben qué corregir en su factura? |
+| Why | La auditoría de experiencia de usuario registró como problema de severidad 3 que los estados "Requiere revisión" y "No elegible" no explican la causa. Sin el motivo, la MYPE no sabe si debe subir otra versión de la factura o contactar a soporte. |
+| What | En el detalle de la factura, el motivo de la observación en lenguaje simple (por ejemplo, "El total no coincide con la suma de los ítems") y la acción sugerida (US23). |
+| Hypothesis | Creemos que mostrar el motivo de "Requiere revisión" y una acción sugerida hará que la MYPE sepa qué corregir en su factura. Sabremos que tuvimos éxito cuando la proporción de MYPEs que identifican correctamente qué deben corregir pase de 33 % a 80 % o más. |
+| Métrica principal | MYPEs que identifican correctamente el dato que deben corregir / MYPEs que abren una factura en "Requiere revisión". |
+| Comprobación | Las mismas sesiones de la semana 14 con 40 MYPEs (20 por grupo), con una factura de prueba cuyo total no cuadra. Resultados en el Trabajo Final. |
+| Plataforma | Aplicación web de la MYPE |
+
+**Experiment Card E7 – Riesgo explicado**
+
+| Campo | Detalle |
+|---|---|
+| Pregunta | Q7: ¿Explicar qué significa cada grado de riesgo aumenta la proporción de inversionistas que eligen una subasta acorde con el riesgo que dicen tolerar? |
+| Why | El mercado muestra el grado de riesgo (A, B o C) como una insignia, sin explicar qué lo determina ni qué ocurre si el pagador se atrasa. Los inversionistas entrevistados pidieron reglas claras sobre el riesgo de cobro antes de invertir. |
+| What | En el detalle de la subasta, una explicación del grado de riesgo: qué significa, qué factores del pagador lo determinan y qué pasa si el pago se retrasa (US28). |
+| Hypothesis | Creemos que explicar qué significa cada grado de riesgo hará que el inversionista elija subastas acordes con el riesgo que dice tolerar. Sabremos que tuvimos éxito cuando la proporción de elecciones acordes con el perfil declarado pase de 40 % a 85 % o más. |
+| Métrica principal | Inversionistas cuya subasta elegida corresponde a su tolerancia declarada / inversionistas que eligen una subasta. |
+| Comprobación | Las mismas sesiones de la semana 14 con 44 inversionistas (22 por grupo). Resultados en el Trabajo Final. |
+| Plataforma | Aplicación móvil del inversionista |
+
+**Experiment Card E8 – Impacto verde visible**
+
+| Campo | Detalle |
+|---|---|
+| Pregunta | Q8: ¿Destacar la certificación verde y su impacto aumenta la proporción de inversionistas que eligen una factura verde frente a una convencional de rentabilidad similar? |
+| Why | El modelo de Factoring Verde supone que los inversionistas prefieren financiar empresas con impacto positivo. Hoy la certificación verde aparece como una insignia pequeña, sin decir qué la respalda. Medir la velocidad de fondeo requiere un volumen de subastas que no se alcanza antes del Trabajo Final, por lo que se mide la preferencia del inversionista, que es lo que produce un fondeo más rápido. |
+| What | En la tarjeta y el detalle de la subasta verde, una etiqueta destacada con el impacto que respalda la certificación de la MYPE (US29). |
+| Hypothesis | Creemos que destacar la certificación verde y su impacto hará que el inversionista prefiera la factura verde cuando su rentabilidad y plazo son similares a los de una convencional. Sabremos que tuvimos éxito cuando la proporción de inversionistas que eligen la factura verde pase de 45 % a 85 % o más. |
+| Métrica principal | Inversionistas que eligen la subasta verde / inversionistas que comparan un par de subastas de TEA y plazo similares. |
+| Comprobación | Las mismas sesiones de la semana 14 con 44 inversionistas (22 por grupo). Resultados en el Trabajo Final. |
 | Plataforma | Aplicación móvil del inversionista |
 
 ## 8.2. Experiment Design
@@ -5030,51 +5125,66 @@ Las cuatro preguntas con mayor puntaje (Q1, Q3, Q2 y Q4) pasan a experimento en 
 
 | ID | Experimento | Hipótesis | H0 (nula) | H1 (alternativa) |
 |---|---|---|---|---|
-| H1 | E1 – Oferta explicada | Creemos que explicar los conceptos de la oferta aumentará la aceptación de ofertas. Sabremos que tuvimos éxito cuando la tasa de aceptación suba de 40 % a 50 % o más. | La tasa de aceptación del grupo tratamiento es igual a la del grupo control. | La tasa de aceptación del grupo tratamiento es distinta a la del grupo control. |
-| H2 | E2 – Confirmación del pago | Creemos que mostrar el estado de confirmación del pago aumentará las recargas completadas sin reintento. Sabremos que tuvimos éxito cuando pasen de 80 % a 90 % o más. | La proporción de recargas completadas sin reintento es igual en ambos grupos. | La proporción es distinta entre ambos grupos. |
-| H3 | E3 – Aviso de aprobación | Creemos que notificar por correo la aprobación aumentará las ofertas aceptadas en las primeras 48 horas. Sabremos que tuvimos éxito cuando pasen de 35 % a 50 % o más. | La proporción de ofertas aceptadas en 48 horas es igual en ambos grupos. | La proporción es distinta entre ambos grupos. |
-| H4 | E4 – Mercado comparable | Creemos que ordenar el mercado y mostrar el mínimo aumentará la conversión de detalle de subasta a inversión. Sabremos que tuvimos éxito cuando pase de 15 % a 20 % o más. | La conversión es igual en ambos grupos. | La conversión es distinta entre ambos grupos. |
+| H1 | E1 – Oferta explicada | Creemos que explicar la TCEA, el descuento y la comisión con un ejemplo en soles hará que las MYPEs entiendan cuánto les cuesta el adelanto. Sabremos que tuvimos éxito cuando la proporción de MYPEs que responden correctamente el costo total pase de 33 % a 80 % o más. | La proporción de MYPEs que entienden el costo es igual con y sin la explicación. | La proporción de MYPEs que entienden el costo es distinta con la explicación. |
+| H2 | E2 – Recarga en confirmación | Creemos que avisar que hay una recarga en confirmación, y bloquear una segunda recarga mientras tanto, evitará que el inversionista pague dos veces. Sabremos que tuvimos éxito cuando la proporción de recargas sin pago duplicado pase de 60 % a 95 % o más. | La proporción de recargas sin pago duplicado es igual en ambos grupos. | La proporción de recargas sin pago duplicado es distinta entre ambos grupos. |
+| H3 | E3 – Aviso de aprobación | Creemos que avisar por correo cuando la factura es aprobada hará que la MYPE revise su oferta sin tener que buscarla. Sabremos que tuvimos éxito cuando la proporción de MYPEs que abren la oferta en 5 minutos o menos pase de 33 % a 80 % o más. | La proporción de MYPEs que abren la oferta a tiempo es igual con y sin el correo. | La proporción de MYPEs que abren la oferta a tiempo es distinta con el correo. |
+| H4 | E4 – Mínimo visible | Creemos que mostrar el mínimo y el restante por fondear antes de ingresar el monto hará que el inversionista complete su inversión sin errores. Sabremos que tuvimos éxito cuando la proporción de inversiones sin error pase de 60 % a 95 % o más. | La proporción de inversiones sin error es igual en ambos grupos. | La proporción de inversiones sin error es distinta entre ambos grupos. |
+| H5 | E5 – Verificación guiada | Creemos que guiar la verificación KYC con un asistente paso a paso y un indicador de estado hará que más MYPEs completen su verificación sin ayuda. Sabremos que tuvimos éxito cuando la proporción de verificaciones completas sin ayuda pase de 50 % a 90 % o más. | La proporción de verificaciones completas sin ayuda es igual con y sin el asistente. | La proporción de verificaciones completas sin ayuda es distinta con el asistente. |
+| H6 | E6 – Motivo de la observación | Creemos que mostrar el motivo de "Requiere revisión" y una acción sugerida hará que la MYPE sepa qué corregir en su factura. Sabremos que tuvimos éxito cuando la proporción de MYPEs que identifican qué corregir pase de 33 % a 80 % o más. | La proporción de MYPEs que identifican qué corregir es igual con y sin el motivo. | La proporción de MYPEs que identifican qué corregir es distinta con el motivo. |
+| H7 | E7 – Riesgo explicado | Creemos que explicar qué significa cada grado de riesgo hará que el inversionista elija subastas acordes con el riesgo que dice tolerar. Sabremos que tuvimos éxito cuando la proporción de elecciones acordes pase de 40 % a 85 % o más. | La proporción de elecciones acordes con el perfil es igual con y sin la explicación. | La proporción de elecciones acordes con el perfil es distinta con la explicación. |
+| H8 | E8 – Impacto verde visible | Creemos que destacar la certificación verde y su impacto hará que el inversionista prefiera la factura verde cuando su rentabilidad y plazo son similares a los de una convencional. Sabremos que tuvimos éxito cuando la proporción que elige la factura verde pase de 45 % a 85 % o más. | La proporción que elige la factura verde es igual con y sin la etiqueta destacada. | La proporción que elige la factura verde es distinta con la etiqueta destacada. |
 
-Las pruebas son bilaterales: se rechaza H0 tanto si el cambio mejora la métrica como si la empeora.
+Las pruebas son bilaterales: se rechaza H0 tanto si el cambio mejora la métrica como si la empeora. Las ocho hipótesis se comprueban con las sesiones de la semana 14, y su resultado (aceptación o rechazo de H0) se reporta en el Trabajo Final.
 
 ### 8.2.2. Domain Business Metrics
 
-Métricas del negocio de crowdfactoring que los experimentos buscan mover:
+Métricas del negocio de crowdfactoring que los experimentos buscan mover. Las métricas principales de cada experimento son el primer indicador, medible en sesiones, de cada una de ellas:
 
-| Métrica de negocio | Definición | Segmento |
-|---|---|---|
-| Tasa de aceptación de ofertas | Ofertas aceptadas / ofertas mostradas | MYPE |
-| Tiempo a la aceptación | Horas entre la aprobación de la factura y la aceptación de la oferta | MYPE |
-| Volumen publicado | Suma del importe de las facturas publicadas en subasta por mes | MYPE |
-| Tasa de recarga exitosa | Recargas acreditadas / recargas iniciadas | Inversionista |
-| Conversión a inversión | Inversiones confirmadas / detalles de subasta abiertos | Inversionista |
-| Tiempo de fondeo | Horas entre la publicación de la subasta y su fondeo al 100 % | Marketplace |
-| Ingreso por comisión | Comisión cobrada sobre el importe de las facturas fondeadas | Negocio |
+| Métrica de negocio | Definición | Segmento | Experimento relacionado |
+|---|---|---|---|
+| Activación de MYPEs | MYPEs con KYC verificado que suben su primera factura / MYPEs registradas | MYPE | E5 |
+| Tasa de aceptación de ofertas | Ofertas aceptadas / ofertas mostradas | MYPE | E1, E3 |
+| Tiempo a la aceptación | Horas entre la aprobación de la factura y la aceptación de la oferta | MYPE | E3 |
+| Facturas recuperadas | Facturas observadas que vuelven a evaluación tras una corrección / facturas observadas | MYPE | E6 |
+| Tasa de recarga exitosa | Recargas acreditadas sin duplicado / recargas iniciadas | Inversionista | E2 |
+| Conversión a inversión | Inversiones confirmadas / detalles de subasta abiertos | Inversionista | E4, E7 |
+| Participación verde | Importe fondeado de facturas verdes / importe fondeado total | Marketplace | E8 |
+| Tiempo de fondeo | Horas entre la publicación de la subasta y su fondeo al 100 % | Marketplace | E4, E8 |
+| Ingreso por comisión | Comisión cobrada sobre el importe de las facturas fondeadas | Negocio | Todos |
 
 ### 8.2.3. Measures
 
-| Experimento | Métrica principal | Fórmula | Métricas secundarias | Métrica de control (guardrail) |
+| Experimento | Métrica principal | Cómo se mide en la sesión | Métricas secundarias | Métrica de control (guardrail) |
 |---|---|---|---|---|
-| E1 | Tasa de aceptación de ofertas | MYPEs que aceptan / MYPEs que ven la oferta | Tiempo en el panel de la oferta; clics en la ayuda contextual | Ofertas vencidas sin respuesta |
-| E2 | Recargas completadas sin reintento | Recargas acreditadas en el primer intento / recargas iniciadas | Tiempo hasta la acreditación; contactos a soporte | Pagos duplicados |
-| E3 | Ofertas aceptadas en 48 h | Ofertas aceptadas dentro de 48 h desde la aprobación / facturas aprobadas | Tasa de apertura del correo; clics en el enlace | Bajas de la lista de correo |
-| E4 | Conversión de detalle a inversión | Inversiones confirmadas / detalles de subasta abiertos | Monto promedio invertido; uso del selector de orden | Errores de validación de monto |
+| E1 | Comprensión del costo del adelanto | Tras revisar la oferta, el participante responde "¿cuánto dinero recibes hoy y cuánto te cuesta el adelanto?". Es correcta si el valor difiere en menos de 1 % del real. | Proporción que acepta la oferta; tiempo en el panel; aperturas de la explicación | SEQ de la tarea (no debe bajar) |
+| E2 | Recargas sin pago duplicado | El evento `topup_started` registra si se inicia una recarga mientras otra está en confirmación; el moderador lo confirma. | Tiempo hasta ver el saldo acreditado; SEQ de la tarea | Recargas abandonadas |
+| E3 | Oferta abierta a tiempo | Se aprueba la factura durante la sesión y se mide el tiempo hasta que el participante abre la oferta. | Proporción que acepta la oferta; apertura del correo | Participantes que no encuentran la oferta antes de terminar la sesión |
+| E4 | Inversiones sin error | El evento `investment_validation_error` registra cualquier monto inválido antes de confirmar. | Tiempo para completar la inversión | Inversiones abandonadas |
+| E5 | Verificación completa sin ayuda | El moderador registra si el participante envía la verificación con todos los datos y documentos sin pedir ayuda. | Tiempo hasta enviar la verificación; pasos repetidos | SEQ de la tarea |
+| E6 | Identifica qué corregir | Al abrir una factura en "Requiere revisión", el participante responde "¿qué harías para que tu factura avance?". Es correcta si menciona el dato observado y la acción de subir una nueva versión. | Tiempo hasta responder; selección de "Subir nueva versión" | Contactos a soporte |
+| E7 | Elección acorde al perfil | Al inicio, el participante declara su tolerancia al riesgo (baja, media o alta). Luego elige una de tres subastas de grado A, B y C. Es acorde si la tolerancia baja elige A, la media elige A o B y la alta elige B o C. | Aperturas de la explicación del riesgo; tiempo para elegir | Inversiones abandonadas |
+| E8 | Elección de la factura verde | El participante compara dos subastas con TEA y plazo similares (diferencia menor a 0.5 puntos y a 5 días), una verde y otra convencional, y elige una. | Aperturas del detalle verde; monto invertido | Tiempo para elegir (no debe subir más de 30 %) |
 
 ### 8.2.4. Conditions
 
 | Experimento | Control (A) | Tratamiento (B) | Unidad de asignación | Distribución |
 |---|---|---|---|---|
-| E1 | Panel de la oferta actual | Panel con ayuda contextual y ejemplo en soles | Usuario MYPE | 50 % / 50 % |
-| E2 | Pantalla de recarga pendiente actual | Pantalla "Confirmando tu pago" con actualización automática | Usuario inversionista | 50 % / 50 % |
-| E3 | Sin correo de aprobación | Correo de aprobación con enlace a la oferta | Usuario MYPE | 50 % / 50 % |
-| E4 | Mercado y confirmación actuales | Selector de orden y mínimo visible | Usuario inversionista | 50 % / 50 % |
+| E1 | Panel de la oferta actual | Panel con ejemplo en soles y explicación de los conceptos | Participante MYPE | 50 % / 50 % |
+| E2 | Billetera y recarga actuales | Aviso de recarga en confirmación y bloqueo de una segunda recarga | Participante inversionista | 50 % / 50 % |
+| E3 | Sin correo de aprobación | Correo de aprobación con enlace a la oferta | Participante MYPE | 50 % / 50 % |
+| E4 | Campo de monto sin ayuda | Mínimo y restante por fondear debajo del campo | Participante inversionista | 50 % / 50 % |
+| E5 | Formulario KYC actual | Asistente de tres pasos con progreso y estado | Participante MYPE | 50 % / 50 % |
+| E6 | Estado "Requiere revisión" sin detalle | Motivo de la observación y acción sugerida | Participante MYPE | 50 % / 50 % |
+| E7 | Insignia de grado de riesgo | Insignia con explicación del grado | Participante inversionista | 50 % / 50 % |
+| E8 | Insignia verde actual | Etiqueta verde destacada con su impacto | Participante inversionista | 50 % / 50 % |
 
-**Reglas comunes:**
+**Protocolo de las sesiones (semana 14):**
 
-* La asignación es aleatoria y estable: un usuario permanece en el mismo grupo durante todo el experimento (hash del identificador de usuario).
-* E1 y E3 se ejecutan sobre la misma población de MYPEs con asignaciones independientes (diseño factorial 2×2), de modo que el efecto de cada cambio se puede analizar por separado.
-* Solo participan usuarios nuevos o activos durante el periodo del experimento; se excluyen las cuentas del equipo y de prueba.
-* No se modifica ningún otro elemento de las pantallas involucradas mientras el experimento está activo.
+* **Participantes:** 40 personas con perfil MYPE (dueños o administradores de micro y pequeñas empresas) y 44 con perfil de inversionista minorista, reclutadas a partir de los participantes de las entrevistas y de sus referidos. Nadie participa en más de un segmento.
+* **Modalidad:** sesiones remotas de 25 minutos por Google Meet, con pantalla compartida, sobre el entorno de pruebas de Vankoo y con datos de prueba (facturas de ejemplo, subastas preparadas y tarjeta de prueba de Stripe).
+* **Asignación:** cada experimento asigna su variante de forma independiente, a partir del hash del identificador del participante. Los cuatro experimentos de la MYPE (E1, E3, E5 y E6) se ejecutan sobre los mismos 40 participantes, y los cuatro del inversionista (E2, E4, E7 y E8) sobre los mismos 44. Como cada asignación es independiente, cada participante aporta datos a cuatro experimentos sin que uno contamine al otro.
+* **Tareas:** MYPE: verificar su empresa, subir una factura, revisar una factura observada y revisar la oferta. Inversionista: recargar su billetera, comparar subastas, elegir una e invertir. El moderador no da pistas y registra las métricas en una hoja estandarizada; los eventos del tracking plan sirven como respaldo.
+* **Exclusiones:** cuentas del equipo, personas que ya participaron en las sesiones de diseño de las variantes y sesiones interrumpidas por problemas de conexión (que se reemplazan por un nuevo participante).
 
 ### 8.2.5. Scale Calculations and Decisions
 
@@ -5092,59 +5202,83 @@ n = [ z(1−α/2) · √(2·p̄·(1−p̄)) + z(1−β) · √(p1·(1−p1) + p2
 donde p1 = tasa base, p2 = p1 + MDE, p̄ = (p1 + p2) / 2
 ```
 
-| Experimento | Tasa base (p1) | MDE | p2 | n por grupo | n total | Volumen diario estimado | Duración estimada |
-|---|---|---|---|---|---|---|---|
-| E1 | 40 % | +10 pp | 50 % | 388 | 776 MYPEs que ven una oferta | 25 | 32 días |
-| E2 | 80 % | +10 pp | 90 % | 199 | 398 recargas iniciadas | 20 | 20 días |
-| E3 | 35 % | +15 pp | 50 % | 170 | 340 facturas aprobadas | 15 | 23 días |
-| E4 | 15 % | +5 pp | 20 % | 906 | 1,812 detalles de subasta abiertos | 60 | 31 días |
+| Experimento | Tasa base (p1) | Origen de la tasa base | MDE | p2 | n por grupo |
+|---|---|---|---|---|---|
+| E1 | 33 % | 1 de 3 MYPEs interpretó la TCEA sin ayuda en las entrevistas de validación | +47 pp | 80 % | 17 |
+| E2 | 60 % | 1 de 3 inversionistas inició una segunda recarga en las entrevistas; se usa un valor conservador | +35 pp | 95 % | 22 |
+| E3 | 33 % | Estimada: sin aviso, la MYPE solo detecta la aprobación si entra a revisar su listado | +47 pp | 80 % | 17 |
+| E4 | 60 % | 2 de 3 inversionistas invirtieron sin error de validación; se usa un valor conservador | +35 pp | 95 % | 22 |
+| E5 | 50 % | Estimada: el formulario actual pide todos los datos y documentos en una sola pantalla | +40 pp | 90 % | 20 |
+| E6 | 33 % | Estimada a partir de la auditoría: el estado no indica la causa ni la acción | +47 pp | 80 % | 17 |
+| E7 | 40 % | Estimada: sin explicación, la elección se guía sobre todo por la TEA | +45 pp | 85 % | 17 |
+| E8 | 45 % | Estimada: con TEA y plazo similares, la elección es cercana al azar | +40 pp | 85 % | 22 |
 
-**Origen de las tasas base:** como el producto aún no registra eventos de uso, las tasas base se estimaron a partir de las entrevistas de validación y de referencias del mercado de factoring. Durante la primera semana de cada experimento se medirá la tasa real del grupo control y, si difiere en más de 5 puntos de la estimada, se recalculará el tamaño de muestra.
+Para la MYPE se toma el mayor tamaño de sus experimentos (E5: 20 por grupo), es decir, **40 participantes**. Para el inversionista, el mayor es 22 por grupo (E2, E4 y E8), es decir, **44 participantes**.
 
 **Decisiones:**
 
-1. **Potencia de 80 %:** se eligió el extremo inferior del rango recomendado (80 % – 95 %) porque el volumen de usuarios en la etapa inicial es limitado; con 95 % de potencia, E4 necesitaría unos 1,500 detalles de subasta por grupo en lugar de 906, lo que extendería el experimento a más de 7 semanas.
-2. **MDE diferenciado:** E4 usa un MDE de 5 puntos porque parte de una tasa base baja, donde un aumento de 5 puntos representa un 33 % de mejora relativa. E3 usa 15 puntos porque un correo solo justifica su costo si el efecto es grande.
-3. **Duración máxima de 5 semanas:** si un experimento no alcanza su muestra en ese plazo, se analiza con la muestra obtenida y se reporta la potencia real alcanzada.
-4. **Sin detener antes de tiempo:** los resultados no se evalúan para tomar decisiones antes de alcanzar el tamaño de muestra, para no inflar la tasa de falsos positivos.
+1. **Comprobación antes del Trabajo Final:** los experimentos se ejecutan en sesiones controladas durante la semana 14, no en producción, para que las ocho hipótesis queden comprobadas y sus resultados se reporten en el TB2 (semana 15). Con el volumen de usuarios actual, un A/B en producción no alcanzaría la muestra en ese plazo.
+2. **MDE grandes:** en sesiones con pocas personas solo se pueden detectar mejoras grandes. Se eligieron metas exigentes porque los cambios atacan problemas observados directamente en las entrevistas y la auditoría. Un efecto menor no justificaría el esfuerzo de implementarlos.
+3. **Tasas base estimadas:** cinco de las ocho tasas base no se midieron en las entrevistas. Se tratan como preliminares: si la tasa observada en el grupo A difiere mucho de la estimada, se informa en el análisis y se recalcula la potencia alcanzada.
+4. **Potencia de 80 %:** se eligió el extremo inferior del rango recomendado (80 % – 95 %) para mantener las sesiones dentro de una semana. Con 95 % de potencia, los experimentos del inversionista necesitarían más de 30 personas por grupo.
+5. **Asignación independiente por experimento:** permite que 84 personas aporten datos a los ocho experimentos, en lugar de las 308 que se necesitarían con experimentos separados.
+6. **Sin evaluar antes de tiempo:** los resultados se analizan solo cuando cada experimento completa su muestra, para no inflar la tasa de falsos positivos.
+
+**Cronograma hacia el Trabajo Final:**
+
+| Semana | Actividad |
+|---|---|
+| 13 | Implementación de las variantes B, los feature flags y el tracking (TS09, TS10, TS12, US21 – US29). Prueba piloto del protocolo con 2 personas por segmento y simulación de cada experimento. |
+| 14 | Sesiones con los 84 participantes y registro de resultados. |
+| 14 – 15 | Análisis estadístico, aceptación o rechazo de cada H0 e interpretación de resultados. |
+| 15 | Reporte en el Trabajo Final y re-priorización del Question Backlog con lo aprendido. |
 
 ### 8.2.6. Methods Selection
 
 | Método | Uso en Vankoo | Experimentos |
 |---|---|---|
-| **A/B testing (diseño entre sujetos)** | Cada usuario ve una sola variante, asignada al azar. Permite atribuir la diferencia en la métrica al cambio. | E1, E2, E3, E4 |
-| **Diseño factorial 2×2** | Combina E1 y E3 sobre la misma población sin que un experimento contamine al otro. | E1, E3 |
-| **Feature flags** | Activan la variante B por usuario sin desplegar una versión distinta: configuración remota en la web y Firebase Remote Config en el móvil (TS09). | E1, E2, E4 |
-| **Prueba z de diferencia de proporciones** | Contrasta H0 frente a H1 para las métricas principales, que son proporciones. | E1, E2, E3, E4 |
-| **Intervalo de confianza del 95 %** | Reporta el tamaño del efecto, no solo si es significativo. | E1, E2, E3, E4 |
-| **Entrevistas de seguimiento** | 2 o 3 entrevistas cortas por experimento para entender el porqué del resultado. | E1, E4 |
+| **A/B testing (diseño entre sujetos)** | Cada participante ve una sola variante de cada experimento. Permite atribuir la diferencia en la métrica al cambio. | E1 – E8 |
+| **Asignación independiente por experimento** | Los cuatro experimentos de cada segmento se ejecutan sobre los mismos participantes, cada uno con su propia asignación, sin que uno contamine al otro. | E1 – E8 |
+| **Sesiones moderadas con tareas** | El participante realiza tareas del producto mientras el moderador registra las métricas sin intervenir. | E1 – E8 |
+| **Feature flags** | Activan la variante B de cada participante sin desplegar una versión distinta. La web, el móvil y el servicio de notificaciones usan la misma regla: el hash del experimento y el identificador del usuario (TS09). | E1 – E8 |
+| **Simulación de las sesiones (Monte Carlo)** | Antes de la semana 14, cada experimento se simula con sus tasas supuestas para comprobar que la muestra y el análisis detectan el efecto buscado (potencia empírica) y para probar el registro de eventos de punta a punta. | E1 – E8 |
+| **Prueba exacta de Fisher** | Contrasta H0 frente a H1 en las métricas principales, que son proporciones. Se usa en lugar de la prueba z porque es la adecuada para muestras pequeñas. | E1 – E8 |
+| **Intervalo de confianza del 95 %** | Reporta el tamaño del efecto (diferencia de proporciones), no solo si es significativo. | E1 – E8 |
+| **Preguntas de cierre** | Dos preguntas abiertas al final de cada sesión para entender el porqué de cada resultado. | E1 – E8 |
 
-**Criterio de decisión:** si p < 0.05 y el límite inferior del intervalo de confianza supera cero, la variante B se implementa para todos los usuarios. Si el resultado no es significativo, se mantiene la versión A y el aprendizaje se registra en el Question Backlog. Si la métrica de control empeora de forma significativa, el experimento se detiene.
+**Criterio de decisión:** si p < 0.05 y el límite inferior del intervalo de confianza supera cero, se rechaza H0 y la variante B se implementa para todos los usuarios. Si el resultado no es significativo, se mantiene la versión A y el aprendizaje se registra en el Question Backlog. Si la métrica de control empeora de forma significativa, se descarta la variante B aunque la métrica principal mejore.
 
 ### 8.2.7. Data Analytics: Goals, KPIs and Metrics Selection
 
 | Objetivo | KPI | Métricas que lo componen | Meta |
 |---|---|---|---|
+| Que más MYPEs empiecen a financiar sus facturas | Activación de MYPEs | Registros, verificaciones KYC enviadas y aprobadas, primeras facturas subidas | ≥ 70 % |
 | Que más MYPEs conviertan sus facturas en liquidez | Tasa de aceptación de ofertas | Ofertas mostradas, ofertas aceptadas, ofertas vencidas | ≥ 50 % |
 | Que la MYPE reciba su dinero más rápido | Tiempo a la aceptación | Hora de aprobación, hora de apertura de la oferta, hora de aceptación | ≤ 48 h para el 50 % de las facturas |
 | Que el inversionista recargue sin fricción | Tasa de recarga exitosa | Recargas iniciadas, acreditadas, fallidas y duplicadas | ≥ 90 % |
-| Que más inversionistas inviertan | Conversión a inversión | Detalles de subasta abiertos, inversiones iniciadas y confirmadas | ≥ 20 % |
-| Que las facturas se fondeen rápido | Tiempo de fondeo | Hora de publicación, hora de fondeo al 100 % | ≤ 24 h para el 90 % de las subastas (Lean UX H03) |
-| Que la plataforma esté disponible | Disponibilidad mensual | Resultado de las sondas de readiness (7.4) | ≥ 99 % |
+| Que más inversionistas inviertan, y de acuerdo con su perfil | Conversión a inversión | Detalles de subasta abiertos, inversiones iniciadas y confirmadas, grado de riesgo elegido | ≥ 20 % |
+| Que el Factoring Verde gane participación | Participación verde | Importe fondeado de facturas verdes y total | ≥ 15 % del volumen (meta planteada en el Lean UX) |
+| Que las facturas se fondeen rápido | Tiempo de fondeo | Hora de publicación, hora de fondeo al 100 % | ≤ 24 h para el 90 % de las subastas (meta planteada en el Lean UX) |
+| Que la plataforma esté disponible | Disponibilidad mensual | Resultado de las sondas de readiness de cada servicio | ≥ 99 % |
 
 ### 8.2.8. Web and Mobile Tracking Plan
 
-Los eventos de la web se envían a **Google Analytics 4** y los de la aplicación móvil a **Firebase Analytics**. Todos los eventos incluyen `user_id` (seudonimizado), `experiment_id` y `variant` (`A` o `B`) cuando el usuario participa en un experimento. No se registran datos personales ni montos de facturas individuales asociados a la identidad del usuario.
+Los eventos de la web se envían a **Google Analytics 4** y los de la aplicación móvil a **Firebase Analytics**. En el entorno de experimentación, cada evento se guarda además en un registro local que el moderador exporta al terminar la sesión. Todos los eventos incluyen `user_id` (seudonimizado), `experiment_id` y `variant` (`A` o `B`) cuando el usuario participa en un experimento. No se registran datos personales ni montos de facturas individuales asociados a la identidad del usuario.
 
 **Aplicación web de la MYPE**
 
 | Evento | Se dispara cuando | Propiedades | Experimento |
 |---|---|---|---|
+| `kyc_started` | La MYPE abre la verificación de su empresa | – | E5 |
+| `kyc_step_completed` | La MYPE completa un paso del asistente | `step` (`company`, `ruc_file`, `representative`) | E5 |
+| `kyc_submitted` | La MYPE envía la verificación | `missing_fields` | E5 |
 | `invoice_uploaded` | La carga del PDF termina correctamente | `invoice_id` | – |
-| `invoice_approved` | El backend aprueba la factura (evento de servidor) | `invoice_id`, `approved_at` | E3 |
+| `invoice_review_viewed` | La MYPE abre una factura en "Requiere revisión" | `invoice_id`, `reason_code` | E6 |
+| `invoice_resubmitted` | La MYPE sube una nueva versión de una factura observada | `invoice_id` | E6 |
+| `invoice_approved` | La evaluación de riesgo aprueba la factura (evento de servidor) | `invoice_id`, `approved_at` | E3 |
 | `approval_email_clicked` | La MYPE abre la oferta desde el enlace del correo | `invoice_id` | E3 |
 | `offer_viewed` | Se muestra el panel de la oferta | `invoice_id`, `tcea`, `days` | E1, E3 |
-| `offer_help_opened` | La MYPE abre la ayuda de un concepto | `concept` (`tcea`, `discount`, `fee`) | E1 |
+| `offer_help_opened` | La MYPE abre la explicación de los conceptos | – | E1 |
 | `offer_accepted` | La MYPE confirma la aceptación | `invoice_id`, `hours_since_approval` | E1, E3 |
 | `offer_expired` | La oferta vence sin respuesta | `invoice_id` | E1 (guardrail) |
 
@@ -5152,83 +5286,531 @@ Los eventos de la web se envían a **Google Analytics 4** y los de la aplicació
 
 | Evento | Se dispara cuando | Propiedades | Experimento |
 |---|---|---|---|
-| `topup_started` | El inversionista confirma el monto y se abre Stripe Checkout | `amount_range` | E2 |
-| `topup_returned` | La app recibe el deep link `vankoo://` de retorno | `status` (`pending`, `failed`) | E2 |
+| `topup_started` | El inversionista confirma el monto y se abre Stripe Checkout | `amount_range`, `pending_before` (si ya había una recarga en confirmación) | E2 |
+| `topup_blocked` | El sistema impide una segunda recarga mientras otra está en confirmación | – | E2 |
 | `topup_credited` | El saldo se acredita | `attempt_number` | E2 |
-| `market_sorted` | El inversionista cambia el orden del mercado | `sort_by` (`tea`, `term`, `funded`) | E4 |
-| `auction_detail_viewed` | Se abre el detalle de una subasta | `auction_id`, `is_green` | E4 |
-| `investment_started` | Se abre la pantalla de confirmación | `auction_id` | E4 |
-| `investment_validation_error` | El monto ingresado no es válido | `reason` (`below_minimum`, `exceeds_remaining`, `insufficient_balance`) | E4 (guardrail) |
-| `investment_confirmed` | La inversión queda registrada | `auction_id`, `amount_range` | E4 |
+| `risk_profile_declared` | El inversionista declara su tolerancia al riesgo | `tolerance` (`low`, `medium`, `high`) | E7 |
+| `auction_detail_viewed` | Se abre el detalle de una subasta | `auction_id`, `risk_grade`, `is_green` | E7, E8 |
+| `risk_info_opened` | El inversionista abre la explicación del grado de riesgo | `risk_grade` | E7 |
+| `investment_started` | Se abre la pantalla de confirmación | `auction_id`, `risk_grade`, `is_green` | E4, E7, E8 |
+| `investment_validation_error` | El monto ingresado no es válido | `reason` (`below_minimum`, `exceeds_remaining`, `insufficient_balance`) | E4 |
+| `investment_confirmed` | La inversión queda registrada | `auction_id`, `amount_range`, `risk_grade`, `is_green` | E4, E7, E8 |
 
 ## 8.3. Experimentation
 
 ### 8.3.1. To-Be User Stories
 
-Las siguientes User Stories y Technical Stories implementan las variantes B de los experimentos (8.1.5) y las mejoras de usabilidad de la auditoría (6.4.1). Continúan la numeración de la sección 3.2 y se asocian a las Epics existentes.
+Las siguientes User Stories y Technical Stories implementan las variantes B de los experimentos E1 a E8, el entorno para ejecutarlos y una mejora de usabilidad detectada en la auditoría de experiencia de usuario. Continúan la numeración de las User Stories del producto (US01 a US20 y TS01 a TS08) y se asocian a las Epics existentes. Todas se implementan en la semana 13, para que los experimentos se ejecuten en la semana 14 y sus resultados se reporten en el Trabajo Final.
 
 | Story ID | User | Priority | Epic |
 |----------|------|----------|------|
 | **US21** | Empresario MYPE | Alta | EP04 – Publicación en subasta (Investment) |
 | **Title** | Entender los conceptos de la oferta de financiamiento | | |
 | **Description** | Como empresario MYPE, deseo ver qué significan la TCEA, el descuento y la comisión con un ejemplo en soles, para entender cuánto me cuesta el adelanto antes de aceptar la oferta. | | |
-| **Acceptance Criteria** | **Escenario 1: Ayuda contextual**<br>Given la MYPE se encuentra en el panel de la oferta y pertenece a la variante B del experimento E1<br>When selecciona el ícono de información junto a TCEA, descuento o comisión<br>Then el sistema muestra una explicación breve del concepto en lenguaje simple<br><br>**Escenario 2: Ejemplo en soles**<br>Given la MYPE pertenece a la variante B<br>When se muestra el panel de la oferta<br>Then el sistema presenta un ejemplo con el importe de la factura, el monto que recibe hoy y el costo total en soles<br><br>**Escenario 3: Variante de control**<br>Given la MYPE pertenece a la variante A<br>When se muestra el panel de la oferta<br>Then el sistema muestra el panel actual sin ayuda contextual | | |
+| **Acceptance Criteria** | **Escenario 1: Ejemplo en soles**<br>Given la MYPE pertenece a la variante B del experimento E1<br>When se muestra el panel de la oferta<br>Then el sistema presenta cuánto recibe hoy y cuánto le cuesta el adelanto por cada S/ 1,000 de factura<br><br>**Escenario 2: Explicación de los conceptos**<br>Given la MYPE pertenece a la variante B<br>When selecciona "¿Qué significan estos montos?"<br>Then el sistema muestra una explicación breve de la TCEA, el descuento y la comisión en lenguaje simple<br><br>**Escenario 3: Variante de control**<br>Given la MYPE pertenece a la variante A<br>When se muestra el panel de la oferta<br>Then el sistema muestra el panel actual sin el ejemplo ni la explicación | | |
 | **US22** | Empresario MYPE | Alta | EP03 – Gestión de facturas (Invoicing) |
 | **Title** | Recibir un aviso cuando mi factura sea aprobada | | |
 | **Description** | Como empresario MYPE, deseo recibir un correo cuando mi factura sea aprobada, para revisar la oferta a tiempo sin tener que entrar a la aplicación a verificar. | | |
-| **Acceptance Criteria** | **Escenario 1: Envío del aviso**<br>Given la MYPE pertenece a la variante B del experimento E3<br>When su factura cambia al estado Aprobada<br>Then el sistema envía un correo con el número de factura, el neto a recibir, la validez de la oferta y un enlace a la oferta<br><br>**Escenario 2: Acceso desde el correo**<br>Given la MYPE recibió el correo de aprobación<br>When selecciona el enlace e inicia sesión<br>Then el sistema la lleva directamente al panel de la oferta de esa factura<br><br>**Escenario 3: Variante de control**<br>Given la MYPE pertenece a la variante A<br>When su factura es aprobada<br>Then el sistema no envía el correo y solo actualiza el estado en Mis facturas | | |
+| **Acceptance Criteria** | **Escenario 1: Envío del aviso**<br>Given la MYPE pertenece a la variante B del experimento E3<br>When la evaluación de riesgo aprueba su factura<br>Then el sistema envía un correo que indica que la oferta está lista y que debe revisarla antes de que venza<br><br>**Escenario 2: Acceso desde el correo**<br>Given la MYPE recibió el correo de aprobación<br>When selecciona el enlace e inicia sesión<br>Then el sistema la lleva directamente al detalle de esa factura, con la oferta<br><br>**Escenario 3: Variante de control**<br>Given la MYPE pertenece a la variante A<br>When su factura es aprobada<br>Then el sistema no envía el correo y solo actualiza el estado en Mis facturas | | |
 | **US23** | Empresario MYPE | Alta | EP03 – Gestión de facturas (Invoicing) |
 | **Title** | Conocer el motivo de una factura observada | | |
 | **Description** | Como empresario MYPE, deseo ver por qué mi factura quedó en Requiere revisión o No elegible y qué puedo hacer, para corregirla o entender por qué no se puede financiar. | | |
-| **Acceptance Criteria** | **Escenario 1: Factura que requiere revisión**<br>Given la validación de consistencia detectó una diferencia en la factura<br>When la MYPE abre el detalle de la factura<br>Then el sistema muestra el motivo de la observación y la opción de subir una nueva versión<br><br>**Escenario 2: Factura no elegible**<br>Given la factura no cumple las condiciones para ser financiada<br>When la MYPE abre el detalle de la factura<br>Then el sistema muestra el motivo y la opción de contactar a soporte | | |
+| **Acceptance Criteria** | **Escenario 1: Factura que requiere revisión**<br>Given la MYPE pertenece a la variante B del experimento E6 y la validación de consistencia detectó una diferencia en su factura<br>When abre el detalle de la factura<br>Then el sistema muestra el motivo de la observación en lenguaje simple y la opción de subir una nueva versión<br><br>**Escenario 2: Factura no elegible**<br>Given la factura no cumple las condiciones para ser financiada<br>When la MYPE abre el detalle de la factura<br>Then el sistema muestra el motivo y la opción de contactar a soporte<br><br>**Escenario 3: Variante de control**<br>Given la MYPE pertenece a la variante A<br>When abre una factura observada<br>Then el sistema muestra solo el estado de la factura | | |
 | **US24** | Inversionista | Alta | EP05 – Billetera (Finance) |
-| **Title** | Saber que mi pago se está confirmando | | |
-| **Description** | Como inversionista, deseo ver que mi pago se está confirmando al volver de la página de pago, para no pagar dos veces y saber cuándo tendré el saldo disponible. | | |
-| **Acceptance Criteria** | **Escenario 1: Pago en confirmación**<br>Given el inversionista pertenece a la variante B del experimento E2 y vuelve a la app desde Stripe<br>When el pago todavía no ha sido confirmado por el proveedor<br>Then el sistema muestra "Confirmando tu pago" y actualiza el estado automáticamente<br><br>**Escenario 2: Pago acreditado**<br>Given el pago está en confirmación<br>When el proveedor confirma el pago<br>Then el sistema muestra el nuevo saldo y el movimiento de recarga<br><br>**Escenario 3: Recarga duplicada**<br>Given existe una recarga en confirmación<br>When el inversionista intenta iniciar otra recarga<br>Then el sistema le informa que hay un pago en curso y le pide esperar su confirmación | | |
+| **Title** | Evitar pagar dos veces una recarga | | |
+| **Description** | Como inversionista, deseo saber que tengo una recarga en confirmación y que la app no me deje iniciar otra mientras tanto, para no pagar dos veces. | | |
+| **Acceptance Criteria** | **Escenario 1: Recarga en confirmación**<br>Given el inversionista pertenece a la variante B del experimento E2 y tiene una recarga que Stripe aún no confirma<br>When abre la pantalla de recarga<br>Then el sistema muestra el aviso "Tienes una recarga en confirmación" con el monto y el acceso a su estado<br><br>**Escenario 2: Segunda recarga bloqueada**<br>Given existe una recarga en confirmación<br>When el inversionista intenta iniciar otra recarga<br>Then el sistema le informa que hay un pago en curso y deshabilita el botón Recargar hasta que se acredite<br><br>**Escenario 3: Pago acreditado**<br>Given la recarga estaba en confirmación<br>When el proveedor confirma el pago<br>Then el sistema retira el aviso y muestra el nuevo saldo | | |
 | **US25** | Inversionista | Media | EP06 – Mercado e inversión (Investment) |
 | **Title** | Ordenar el mercado por rentabilidad y plazo | | |
 | **Description** | Como inversionista, deseo ordenar las subastas del mercado por TEA, plazo o porcentaje fondeado, para comparar oportunidades rápidamente. | | |
-| **Acceptance Criteria** | **Escenario 1: Ordenar por TEA**<br>Given el inversionista pertenece a la variante B del experimento E4 y se encuentra en el mercado<br>When selecciona Ordenar por TEA<br>Then el sistema muestra las subastas de mayor a menor TEA<br><br>**Escenario 2: Orden combinado con filtro**<br>Given el inversionista aplicó el filtro Verdes<br>When selecciona Ordenar por plazo<br>Then el sistema muestra solo las subastas verdes, de menor a mayor plazo | | |
-| **US26** | Inversionista | Media | EP06 – Mercado e inversión (Investment) |
+| **Acceptance Criteria** | **Escenario 1: Ordenar por TEA**<br>Given el inversionista se encuentra en el mercado<br>When selecciona Ordenar por TEA<br>Then el sistema muestra las subastas de mayor a menor TEA<br><br>**Escenario 2: Orden combinado con filtro**<br>Given el inversionista aplicó el filtro Verdes<br>When selecciona Ordenar por plazo<br>Then el sistema muestra solo las subastas verdes, de menor a mayor plazo | | |
+| **US26** | Inversionista | Alta | EP06 – Mercado e inversión (Investment) |
 | **Title** | Conocer el monto mínimo antes de invertir | | |
 | **Description** | Como inversionista, deseo ver el monto mínimo y el restante por fondear antes de ingresar mi monto, para no cometer errores al confirmar la inversión. | | |
-| **Acceptance Criteria** | **Escenario 1: Ayuda en el campo de monto**<br>Given el inversionista pertenece a la variante B y abre la confirmación de inversión<br>When se muestra el campo de monto<br>Then el sistema indica debajo del campo el mínimo por factura y el monto restante por fondear<br><br>**Escenario 2: Monto inválido**<br>Given el inversionista ingresó un monto menor al mínimo o mayor al restante<br>When revisa el formulario<br>Then el sistema muestra el motivo junto al campo y mantiene deshabilitado el botón Confirmar | | |
+| **Acceptance Criteria** | **Escenario 1: Ayuda en el campo de monto**<br>Given el inversionista pertenece a la variante B del experimento E4 y abre la confirmación de inversión<br>When se muestra el campo de monto<br>Then el sistema indica debajo del campo el mínimo por inversión y el monto restante por fondear<br><br>**Escenario 2: Monto inválido**<br>Given el inversionista ingresó un monto menor al mínimo o mayor al restante<br>When revisa el formulario<br>Then el sistema muestra el motivo junto al campo y mantiene deshabilitado el botón Confirmar | | |
+| **US27** | Empresario MYPE | Alta | EP02 – Gestión de acceso (IAM) |
+| **Title** | Verificar mi empresa paso a paso | | |
+| **Description** | Como empresario MYPE, deseo que la verificación de mi empresa me guíe paso a paso y me diga qué falta, para completarla sin ayuda y poder subir mi primera factura. | | |
+| **Acceptance Criteria** | **Escenario 1: Asistente por pasos**<br>Given la MYPE pertenece a la variante B del experimento E5 y aún no verifica su empresa<br>When abre la verificación<br>Then el sistema muestra tres pasos (datos de la empresa, domicilio fiscal y ficha RUC) con una barra de progreso<br><br>**Escenario 2: Datos faltantes**<br>Given la MYPE intenta avanzar con un dato obligatorio vacío<br>When selecciona Continuar<br>Then el sistema señala el dato que falta y no avanza al siguiente paso<br><br>**Escenario 3: Estado de la revisión**<br>Given la MYPE envió su verificación<br>When vuelve a la aplicación<br>Then el sistema muestra el estado de la revisión y qué podrá hacer cuando se apruebe | | |
+| **US28** | Inversionista | Media | EP06 – Mercado e inversión (Investment) |
+| **Title** | Entender el grado de riesgo de una subasta | | |
+| **Description** | Como inversionista, deseo saber qué significa el grado de riesgo de una subasta y qué pasa si el pagador se atrasa, para elegir inversiones acordes con el riesgo que estoy dispuesto a asumir. | | |
+| **Acceptance Criteria** | **Escenario 1: Explicación del grado**<br>Given el inversionista pertenece a la variante B del experimento E7 y abre el detalle de una subasta<br>When selecciona el grado de riesgo<br>Then el sistema explica qué significa ese grado, qué factores del pagador lo determinan y qué ocurre si el pago se retrasa<br><br>**Escenario 2: Variante de control**<br>Given el inversionista pertenece a la variante A<br>When abre el detalle de una subasta<br>Then el sistema muestra solo la insignia del grado | | |
+| **US29** | Inversionista | Media | EP06 – Mercado e inversión (Investment) |
+| **Title** | Reconocer las facturas verdes y su impacto | | |
+| **Description** | Como inversionista, deseo ver de forma destacada qué subastas son verdes y qué impacto respalda su certificación, para elegir inversiones con impacto positivo. | | |
+| **Acceptance Criteria** | **Escenario 1: Etiqueta destacada**<br>Given el inversionista pertenece a la variante B del experimento E8<br>When el mercado muestra una subasta verde<br>Then la tarjeta presenta una etiqueta verde destacada con el impacto de la MYPE<br><br>**Escenario 2: Detalle del impacto**<br>Given el inversionista abre el detalle de una subasta verde<br>When revisa la información de la MYPE<br>Then el sistema explica qué certificación tiene la empresa y qué impacto respalda | | |
 | **TS09** | Developer | Alta | EP07 – Plataforma y servicios (Technical Stories) |
 | **Title** | Feature flags para experimentos | | |
 | **Description** | Como developer, deseo asignar a cada usuario una variante estable por experimento y activar funcionalidades según esa variante, para ejecutar experimentos A/B sin desplegar versiones distintas. | | |
-| **Acceptance Criteria** | **Escenario 1: Asignación estable**<br>Given un experimento activo con distribución 50 / 50<br>When un usuario inicia sesión en distintas ocasiones<br>Then el sistema le asigna siempre la misma variante, calculada a partir del hash de su identificador<br><br>**Escenario 2: Desactivación**<br>Given un experimento se detiene<br>When se desactiva su flag en la configuración remota<br>Then todos los usuarios ven la variante A sin necesidad de un nuevo despliegue | | |
+| **Acceptance Criteria** | **Escenario 1: Asignación estable**<br>Given un experimento activo con distribución 50 / 50<br>When un usuario inicia sesión en distintas ocasiones, en la web o en el móvil<br>Then el sistema le asigna siempre la misma variante, calculada a partir del hash del experimento y su identificador<br><br>**Escenario 2: Variante forzada para pilotos**<br>Given el moderador prepara una sesión piloto<br>When fuerza la variante de un experimento en la configuración<br>Then el usuario ve esa variante sin necesidad de un nuevo despliegue | | |
 | **TS10** | Developer | Alta | EP07 – Plataforma y servicios (Technical Stories) |
 | **Title** | Registro de eventos de analítica | | |
 | **Description** | Como developer, deseo registrar los eventos del tracking plan en Google Analytics 4 y Firebase Analytics, para medir las métricas de los experimentos. | | |
-| **Acceptance Criteria** | **Escenario 1: Evento con variante**<br>Given un usuario participa en un experimento<br>When realiza una acción definida en el tracking plan (8.2.8)<br>Then el sistema envía el evento con `experiment_id` y `variant`<br><br>**Escenario 2: Sin datos personales**<br>Given se envía cualquier evento de analítica<br>When se revisan sus propiedades<br>Then no contienen nombre, correo, documento de identidad ni montos asociados a la identidad del usuario | | |
+| **Acceptance Criteria** | **Escenario 1: Evento con variante**<br>Given un usuario participa en un experimento<br>When realiza una acción definida en el tracking plan de experimentos<br>Then el sistema registra el evento con `experiment_id` y `variant`<br><br>**Escenario 2: Sin datos personales**<br>Given se registra cualquier evento de analítica<br>When se revisan sus propiedades<br>Then no contienen nombre, correo, documento de identidad ni montos asociados a la identidad del usuario | | |
 | **TS11** | Developer | Media | EP07 – Plataforma y servicios (Technical Stories) |
 | **Title** | Endpoint de salud y alertas de monitoreo | | |
 | **Description** | Como developer, deseo que todos los servicios expongan su estado de salud y que las caídas generen alertas, para detectar problemas en producción antes que los usuarios. | | |
 | **Acceptance Criteria** | **Escenario 1: Salud del Profile Service**<br>Given el Profile Service está desplegado<br>When se consulta su endpoint de salud<br>Then responde el estado del servicio y de su base de datos<br><br>**Escenario 2: Alerta por caída**<br>Given un servicio no responde en 3 sondeos consecutivos<br>When se evalúa la regla de alerta<br>Then el equipo recibe una notificación por correo y en el canal del equipo | | |
+| **TS12** | Developer | Alta | EP07 – Plataforma y servicios (Technical Stories) |
+| **Title** | Entorno de experimentación con datos de prueba | | |
+| **Description** | Como developer, deseo un entorno que se levante con un solo comando, con datos de prueba y una evaluación de riesgo que no dependa de fuentes externas, para ejecutar las sesiones y simular los experimentos sin preparar datos a mano. | | |
+| **Acceptance Criteria** | **Escenario 1: Datos de prueba**<br>Given el entorno de experimentación se levanta desde cero<br>When termina de iniciar<br>Then existen cuentas de prueba de ambos segmentos, una factura con oferta lista, una factura observada y subastas publicadas de grados A, B y C, verdes y convencionales<br><br>**Escenario 2: Riesgo sin fuentes externas**<br>Given el entorno no tiene acceso a los padrones de SUNAT<br>When se evalúa una factura<br>Then el servicio de riesgo asigna un grado A, B o C estable para cada pagador, en lugar de calificarlas todas con C<br><br>**Escenario 3: Simulación**<br>Given el moderador abre el panel de simulación<br>When ejecuta la simulación de un experimento<br>Then el sistema genera participantes de ambos grupos, calcula las proporciones, la prueba exacta de Fisher y la decisión sobre H0, y permite exportar los datos | | |
 
 ### 8.3.2. To-Be Product Backlog
 
-El To-Be Product Backlog agrega las historias anteriores a las ya implementadas en la versión v1.0.0 (3.3). El orden sigue la prioridad del Question Backlog (8.1.4): primero las bases técnicas que permiten ejecutar y medir cualquier experimento, luego las variantes de los experimentos con mayor puntaje y, al final, las mejoras de soporte.
+El To-Be Product Backlog agrega las historias anteriores a las ya implementadas en la versión v1.0.0, que suman 123 Story Points. El orden sigue la prioridad del Question Backlog: primero las bases técnicas sin las que ningún experimento se puede ejecutar ni medir, luego las variantes de cada experimento y al final las mejoras que no forman parte de un experimento.
 
 | # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8) | Experimento |
 |---------|---------------|--------|-------------|----------------------------------|-------------|
 | 1 | TS09 | Feature flags para experimentos | Como developer, deseo asignar a cada usuario una variante estable por experimento y activar funcionalidades según esa variante, para ejecutar experimentos A/B sin desplegar versiones distintas. | 5 | Todos |
 | 2 | TS10 | Registro de eventos de analítica | Como developer, deseo registrar los eventos del tracking plan en Google Analytics 4 y Firebase Analytics, para medir las métricas de los experimentos. | 5 | Todos |
-| 3 | US21 | Entender los conceptos de la oferta de financiamiento | Como empresario MYPE, deseo ver qué significan la TCEA, el descuento y la comisión con un ejemplo en soles, para entender cuánto me cuesta el adelanto antes de aceptar la oferta. | 3 | E1 |
-| 4 | US24 | Saber que mi pago se está confirmando | Como inversionista, deseo ver que mi pago se está confirmando al volver de la página de pago, para no pagar dos veces y saber cuándo tendré el saldo disponible. | 5 | E2 |
-| 5 | US22 | Recibir un aviso cuando mi factura sea aprobada | Como empresario MYPE, deseo recibir un correo cuando mi factura sea aprobada, para revisar la oferta a tiempo sin tener que entrar a la aplicación a verificar. | 5 | E3 |
-| 6 | US25 | Ordenar el mercado por rentabilidad y plazo | Como inversionista, deseo ordenar las subastas del mercado por TEA, plazo o porcentaje fondeado, para comparar oportunidades rápidamente. | 3 | E4 |
+| 3 | TS12 | Entorno de experimentación con datos de prueba | Como developer, deseo un entorno que se levante con un solo comando, con datos de prueba y una evaluación de riesgo que no dependa de fuentes externas, para ejecutar las sesiones y simular los experimentos. | 5 | Todos |
+| 4 | US21 | Entender los conceptos de la oferta de financiamiento | Como empresario MYPE, deseo ver qué significan la TCEA, el descuento y la comisión con un ejemplo en soles, para entender cuánto me cuesta el adelanto antes de aceptar la oferta. | 3 | E1 |
+| 5 | US24 | Evitar pagar dos veces una recarga | Como inversionista, deseo saber que tengo una recarga en confirmación y que la app no me deje iniciar otra mientras tanto, para no pagar dos veces. | 3 | E2 |
+| 6 | US22 | Recibir un aviso cuando mi factura sea aprobada | Como empresario MYPE, deseo recibir un correo cuando mi factura sea aprobada, para revisar la oferta a tiempo sin tener que entrar a la aplicación a verificar. | 5 | E3 |
 | 7 | US26 | Conocer el monto mínimo antes de invertir | Como inversionista, deseo ver el monto mínimo y el restante por fondear antes de ingresar mi monto, para no cometer errores al confirmar la inversión. | 2 | E4 |
-| 8 | US23 | Conocer el motivo de una factura observada | Como empresario MYPE, deseo ver por qué mi factura quedó en Requiere revisión o No elegible y qué puedo hacer, para corregirla o entender por qué no se puede financiar. | 3 | – (auditoría #1) |
-| 9 | TS11 | Endpoint de salud y alertas de monitoreo | Como developer, deseo que todos los servicios expongan su estado de salud y que las caídas generen alertas, para detectar problemas en producción antes que los usuarios. | 3 | – (7.4) |
+| 8 | US27 | Verificar mi empresa paso a paso | Como empresario MYPE, deseo que la verificación de mi empresa me guíe paso a paso y me diga qué falta, para completarla sin ayuda y poder subir mi primera factura. | 5 | E5 |
+| 9 | US23 | Conocer el motivo de una factura observada | Como empresario MYPE, deseo ver por qué mi factura quedó en Requiere revisión o No elegible y qué puedo hacer, para corregirla o entender por qué no se puede financiar. | 3 | E6 |
+| 10 | US28 | Entender el grado de riesgo de una subasta | Como inversionista, deseo saber qué significa el grado de riesgo de una subasta y qué pasa si el pagador se atrasa, para elegir inversiones acordes con el riesgo que estoy dispuesto a asumir. | 2 | E7 |
+| 11 | US29 | Reconocer las facturas verdes y su impacto | Como inversionista, deseo ver de forma destacada qué subastas son verdes y qué impacto respalda su certificación, para elegir inversiones con impacto positivo. | 2 | E8 |
+| 12 | US25 | Ordenar el mercado por rentabilidad y plazo | Como inversionista, deseo ordenar las subastas del mercado por TEA, plazo o porcentaje fondeado, para comparar oportunidades rápidamente. | 3 | – (problema #7 de la auditoría UX) |
+| 13 | TS11 | Endpoint de salud y alertas de monitoreo | Como developer, deseo que todos los servicios expongan su estado de salud y que las caídas generen alertas, para detectar problemas en producción antes que los usuarios. | 3 | – (monitoreo continuo) |
 
-Total de Story Points del To-Be Product Backlog: **34**. Sumados a los 123 de la versión v1.0.0, el backlog acumulado del producto llega a **157 Story Points**.
+Total de Story Points del To-Be Product Backlog: **46**. Sumados a los 123 de la versión v1.0.0, el backlog acumulado del producto llega a **169 Story Points**.
+
+### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
+
+El ciclo de vida To-Be sigue la misma cadena de integración y despliegue del Capítulo VII, con tres piezas nuevas que permiten experimentar sin publicar versiones distintas del producto:
+
+1. **Feature flags por hash (TS09).** Cada usuario recibe una variante estable por experimento: se calcula el hash FNV-1a de `experimento:userId` y, si es par, le toca la versión A (actual); si es impar, la B (nueva). La web de la MYPE (TypeScript), la aplicación del inversionista (Kotlin Multiplatform) y el Notification Service usan la misma regla, por lo que un mismo usuario ve la misma variante en todos los canales. Para las sesiones moderadas, la variante se puede fijar: en la web con `?exp=E1:B`, en el móvil con la propiedad de Gradle `vankoo.experiments` y en el backend con la variable `EXPERIMENT_OVERRIDES`.
+2. **Registro de eventos (TS10).** Los eventos del tracking plan (8.2.8) llevan `experiment_id` y `variant`. En la web se guardan en un registro local que el moderador exporta al final de la sesión (`vankooExperiments.export()`); en el móvil se escriben en Logcat con la etiqueta `[experiment]`.
+3. **Entorno de experimentación (TS12).** Un solo comando (`iniciar-experimentos.bat`) levanta los once servicios con Docker Compose y ejecuta un script semilla. El script crea las cuentas de prueba con KYC verificado, sube facturas con datos embebidos y publica subastas de grado A, B y C, verdes y convencionales. Para que la evaluación de riesgo no dependa de los padrones de SUNAT, el Risk Service usa en este entorno una nota calculada a partir del RUC del pagador (`DEMO_GRADING=true`). El panel `/lab` de la web simula cada experimento con una semilla fija y calcula la prueba exacta de Fisher, el intervalo de confianza y la potencia empírica.
+
+| Etapa | Qué ocurre con un experimento | Herramienta |
+|---|---|---|
+| Código | La variante B se implementa detrás del flag, sin borrar la versión A | Git, GitFlow (`feature/*`) |
+| Integración | Las pruebas unitarias cubren la asignación de variantes y el envío condicionado del correo de E3 | Vitest, Jest, JUnit, pytest |
+| Entorno de experimentación | Stack local con datos semilla, sin dependencias externas | Docker Compose, `seed-experimentos.mjs` |
+| Simulación | Comprobación de la muestra, el análisis y la potencia antes de las sesiones | Panel `/lab` |
+| Sesiones | Cada participante usa su variante; el moderador exporta los eventos | Web, APK de prueba, Mailpit |
+| Decisión | Si se rechaza H0, la variante B pasa a ser la única y se retira el flag | Pull Request a `develop` |
+
+#### 8.3.3.1. To-Be Sprint Backlogs
+
+El Sprint 2 abarcó las semanas 13 y 14 y contiene las historias del To-Be Product Backlog que hacen posible ejecutar los ocho experimentos.
+
+| Sprint # | Sprint 2 |
+|----------|----------|
+| **Sprint Planning Background** | |
+| Date | 16/11/2026 |
+| Time | 19:00 |
+| Location | Reunión virtual (Discord) |
+| Prepared By | Amaro Villar, Anjali |
+| Attendees (to planning meeting) | Acuache Lucas, Mathias Joaquin / Amaro Villar, Anjali / García Bernal, Daniela / Pillaca Vidal, Luis Angel |
+| Sprint n - 1 Review Summary | El Sprint 1 entregó el flujo mínimo de extremo a extremo (v1.0.0, 115 Story Points). La auditoría de experiencia de usuario y las entrevistas de validación identificaron los problemas que dieron origen a las ocho preguntas del Question Backlog. |
+| Sprint n - 1 Retrospective Summary | Se mantuvo la organización por bounded context. Como mejora, cada historia debe incluir sus eventos de tracking desde el inicio, para no instrumentar el producto al final. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Tener listas las variantes B de los ocho experimentos, con su asignación estable, su registro de eventos y un entorno que se levante con un solo comando. Métrica: cada experimento se puede ejecutar de punta a punta en el entorno local y simular en el panel `/lab`. |
+| Sprint 2 Velocity | 46 |
+| Sum of Story Points | 46 |
+
+| User Story Id | Work-Item / Task Id | Título | Descripción | Estimación (Hours) | Asignado a | Estado |
+|---------------|---------------------|--------|-------------|--------------------|------------|--------|
+| TS09 | WI41 | Asignación de variantes en la web | Implementar `assignVariant` (FNV-1a), el hook `useVariant` y la lectura de `?exp=` en la web de la MYPE. | 4 | Amaro Villar, Anjali | Done |
+| TS09 | WI42 | Asignación de variantes en el móvil | Implementar `Experiments.variantFor` en Kotlin Multiplatform y la propiedad `vankoo.experiments` de la APK de prueba. | 4 | Pillaca Vidal, Luis Angel | Done |
+| TS09 | WI43 | Asignación de variantes en notificaciones | Implementar `variantFor` y `EXPERIMENT_OVERRIDES` en el Notification Service, con pruebas unitarias. | 3 | Amaro Villar, Anjali | Done |
+| TS10 | WI44 | Registro de eventos web | Registrar los eventos de E1, E3, E5 y E6 con `experiment_id` y `variant`, y exportarlos desde la consola. | 4 | Acuache Lucas, Mathias Joaquin | Done |
+| TS10 | WI45 | Registro de eventos móvil | Registrar los eventos de E2, E4, E7 y E8 en Logcat con la etiqueta `[experiment]`. | 3 | Pillaca Vidal, Luis Angel | Done |
+| TS12 | WI46 | Nota de riesgo de demostración | Agregar `DEMO_GRADING` al Risk Service: nota A/B/C estable por RUC del pagador y MYPE verdes de demostración. | 4 | Pillaca Vidal, Luis Angel | Done |
+| TS12 | WI47 | Script semilla | Crear cuentas, verificar KYC, subir facturas con datos embebidos y publicar subastas de grado A, B y C. | 6 | Amaro Villar, Anjali | Done |
+| TS12 | WI48 | Panel de simulación | Implementar `/lab`: simulación con semilla, prueba exacta de Fisher, intervalo de confianza, potencia empírica y exportación CSV. | 6 | Amaro Villar, Anjali | Done |
+| US21 | WI49 | Explicación de la oferta (E1) | Mostrar en el panel de oferta qué significan la TCEA, el descuento y la comisión, con un ejemplo en soles. | 4 | Acuache Lucas, Mathias Joaquin | Done |
+| US24 | WI50 | Recarga en confirmación (E2) | Recordar la recarga pendiente, avisarla en la pantalla de recarga y bloquear una segunda recarga hasta que se acredite. | 5 | Pillaca Vidal, Luis Angel | Done |
+| US22 | WI51 | Correo de aprobación (E3) | Consumir `AuctionEvaluated` y enviar el correo "Tu factura fue aprobada: revisa tu oferta" solo a la variante B. | 5 | Amaro Villar, Anjali | Done |
+| US26 | WI52 | Mínimo y restante visibles (E4) | Mostrar el mínimo y el restante por fondear en la confirmación de inversión, y registrar los errores de validación. | 3 | García Bernal, Daniela | Done |
+| US27 | WI53 | Verificación guiada (E5) | Convertir el formulario de verificación en un asistente de tres pasos con barra de progreso y aviso de datos faltantes. | 6 | García Bernal, Daniela | Done |
+| US23 | WI54 | Motivo de la observación (E6) | Mostrar el motivo de la revisión y los campos dudosos solo en la variante B; registrar el reenvío de la factura. | 4 | Acuache Lucas, Mathias Joaquin | Done |
+| US28 | WI55 | Riesgo explicado (E7) | Agregar en el detalle de la subasta la explicación desplegable del grado de riesgo. | 3 | García Bernal, Daniela | Done |
+| US29 | WI56 | Impacto verde visible (E8) | Reemplazar la insignia verde por una etiqueta de impacto en la tarjeta y el detalle de la subasta. | 3 | García Bernal, Daniela | Done |
+| US25 | WI57 | Ordenar el mercado | Ordenar las subastas por TEA, plazo o porcentaje fondeado. | 4 | Pillaca Vidal, Luis Angel | To-Do |
+| TS11 | WI58 | Salud y alertas | Exponer el estado de salud de todos los servicios y alertar las caídas. | 4 | Acuache Lucas, Mathias Joaquin | In-Process |
+
+US25 y TS11 no forman parte de ningún experimento y pasan al siguiente Sprint, de modo que el Sprint se concentró en las historias que las sesiones necesitaban.
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+Los experimentos del TB2 no modifican el Landing Page: ninguna de las ocho preguntas trata sobre la captación de visitantes, sino sobre el uso de las aplicaciones web y móvil. El Landing Page se mantiene en la versión del Capítulo V y sigue siendo el punto de entrada a ambas aplicaciones.
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+La aplicación web de la MYPE implementa las variantes B de cuatro experimentos. La variante se puede fijar agregando `?exp=E1:B` (o `E5:B`, `E6:B`) a la URL; el valor queda guardado en el navegador hasta que se indique otro.
+
+| Experimento | Versión A (actual) | Versión B (nueva) | Archivo principal |
+|---|---|---|---|
+| E1 – Oferta explicada | Panel de oferta con importe, descuento, comisión, neto, TCEA y plazo | Además, una explicación de la TCEA, el descuento y la comisión con un ejemplo en soles | `investment/presentation/components/SettlementPanel.tsx` |
+| E3 – Aviso de aprobación | Sin correo: la MYPE se entera al entrar a su listado | Correo "Tu factura fue aprobada: revisa tu oferta" con el enlace a la factura | Notification Service (ver 8.3.3.5) |
+| E5 – Verificación guiada | Formulario de verificación en una sola pantalla | Asistente de tres pasos (datos de la empresa, domicilio fiscal y ficha RUC) con barra de progreso y aviso de lo que falta | `profile/presentation/components/OnboardingForm.tsx` |
+| E6 – Motivo de la observación | Mensaje genérico de "Requiere revisión" | Motivo de la observación y campos dudosos resaltados | `invoicing/presentation/views/InvoiceDetail.tsx` |
+
+Además, la ruta `/lab` muestra el panel de simulación de los ocho experimentos (8.4.1).
+
+![E1, versión A: panel de oferta actual.](assets/cap8-experiment-driven-development/e1-oferta-a.png)
+
+*Figura 8.3.3.3.1. E1, versión A: panel de oferta actual.*
+
+![E1, versión B: panel de oferta con la explicación de la TCEA, el descuento y la comisión.](assets/cap8-experiment-driven-development/e1-oferta-b.png)
+
+*Figura 8.3.3.3.2. E1, versión B: panel de oferta con la explicación de la TCEA, el descuento y la comisión.*
+
+![E3, versión B: correo "Tu factura fue aprobada: revisa tu oferta" recibido en Mailpit.](assets/cap8-experiment-driven-development/e3-correo-aprobacion.png)
+
+*Figura 8.3.3.3.3. E3, versión B: correo "Tu factura fue aprobada: revisa tu oferta" recibido en Mailpit.*
+
+![E5, versión B: asistente de verificación en el paso 2 de 3.](assets/cap8-experiment-driven-development/e5-verificacion-b.png)
+
+*Figura 8.3.3.3.4. E5, versión B: asistente de verificación en el paso 2 de 3.*
+
+![E6, versión A: factura en revisión con el mensaje genérico.](assets/cap8-experiment-driven-development/e6-observada-a.png)
+
+*Figura 8.3.3.3.5. E6, versión A: factura en revisión con el mensaje genérico.*
+
+![E6, versión B: factura en revisión con el motivo y los campos dudosos.](assets/cap8-experiment-driven-development/e6-observada-b.png)
+
+*Figura 8.3.3.3.6. E6, versión B: factura en revisión con el motivo y los campos dudosos.*
+
+![Panel /lab con la semilla 14: resultados de los ocho experimentos.](assets/cap8-experiment-driven-development/lab-semilla-14.png)
+
+*Figura 8.3.3.3.7. Panel /lab con la semilla 14: resultados de los ocho experimentos.*
+
+**Cómo verificarlo:** con el entorno levantado, iniciar sesión en `http://localhost:5173` con una de las cuentas del archivo `experimentos-cuentas.md`, abrir la factura publicada (E1) o la factura en revisión (E6) y alternar `?exp=E1:A` / `?exp=E1:B`. Los eventos registrados se consultan en la consola del navegador con `vankooExperiments.export()`.
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+La aplicación del inversionista implementa las variantes B de los otros cuatro experimentos. La APK de prueba se compila con la variante fijada, por ejemplo `-Pvankoo.experiments=E2:B,E4:B,E7:B,E8:B`; sin esa propiedad, cada inversionista recibe la variante que le asigna el hash.
+
+| Experimento | Versión A (actual) | Versión B (nueva) | Archivo principal |
+|---|---|---|---|
+| E2 – Recarga en confirmación | Se puede iniciar otra recarga mientras la anterior espera la confirmación de Stripe | Aviso "Tienes una recarga en confirmación", acceso al estado del pago y bloqueo de una segunda recarga | `finance/presentation/topup/TopUpScreen.kt` |
+| E4 – Mínimo visible | El mínimo aparece solo cuando el monto ingresado es inválido | "Mínimo S/ X · Restan S/ Y por fondear" visible antes de escribir el monto | `investment/presentation/confirm/ConfirmInvestmentScreen.kt` |
+| E7 – Riesgo explicado | Solo la letra del grado (A, B o C) | Explicación desplegable "¿Qué significa el grado X?" con lo que ocurre si el pagador se atrasa | `investment/presentation/components/ExperimentPanels.kt` |
+| E8 – Impacto verde visible | Insignia "Verde" | Etiqueta de impacto con el respaldo de la certificación ISO 14001, en la tarjeta y en el detalle | `investment/presentation/components/AuctionCard.kt` |
+
+<img src="./assets/cap8-experiment-driven-development/e2-recarga-b.png" alt="E2, versión B: aviso de recarga en confirmación y botón de recarga bloqueado." width="320">
+
+*Figura 8.3.3.4.1. E2, versión B: aviso de recarga en confirmación y botón de recarga bloqueado.*
+
+<img src="./assets/cap8-experiment-driven-development/e4-confirmacion-a.png" alt="E4, versión A: confirmación de inversión sin el mínimo visible." width="320">
+
+*Figura 8.3.3.4.2. E4, versión A: confirmación de inversión sin el mínimo visible.*
+
+<img src="./assets/cap8-experiment-driven-development/e4-confirmacion-b.png" alt="E4, versión B: mínimo y restante por fondear visibles." width="320">
+
+*Figura 8.3.3.4.3. E4, versión B: mínimo y restante por fondear visibles.*
+
+<img src="./assets/cap8-experiment-driven-development/e7-riesgo-b.png" alt="E7, versión B: explicación del grado de riesgo desplegada." width="320">
+
+*Figura 8.3.3.4.4. E7, versión B: explicación del grado de riesgo desplegada.*
+
+<img src="./assets/cap8-experiment-driven-development/e8-mercado-a.png" alt="E8, versión A: tarjeta del mercado con la insignia verde." width="320">
+
+*Figura 8.3.3.4.5. E8, versión A: tarjeta del mercado con la insignia verde.*
+
+<img src="./assets/cap8-experiment-driven-development/e8-mercado-b.png" alt="E8, versión B: tarjeta del mercado con la etiqueta de impacto verde." width="320">
+
+*Figura 8.3.3.4.6. E8, versión B: tarjeta del mercado con la etiqueta de impacto verde.*
+
+**Cómo verificarlo:** instalar la APK, ejecutar `adb reverse tcp:8080 tcp:8080`, iniciar sesión con una cuenta de inversionista del archivo `experimentos-cuentas.md` y seguir los eventos con `adb logcat | findstr "[experiment]"`.
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+Dos servicios del backend cambiaron para los experimentos; el resto de endpoints son los del Capítulo V.
+
+**Notification Service (E3).** El suscriptor del ciclo de vida de la subasta ahora consume el evento `AuctionEvaluated` del tópico de Investment y, solo si la MYPE pertenece a la variante B de E3, crea la notificación `OFFER_READY` por correo. El correo enlaza a `/invoicing/{invoiceId}`. Las pruebas unitarias comprueban que la variante A no recibe correo y que la B sí.
+
+**Risk Service (TS12).** Con `DEMO_GRADING=true`, la política de puntuación calcula la nota a partir del RUC del pagador: 40 puntos más `sha256(ruc) mod 50`, con A desde 75 y B desde 55. En una muestra de 300 RUCs, la nota se distribuyó en 107 A, 114 B y 79 C. Con la misma variable, la mitad de las MYPE recibe un certificado ISO 14001 de demostración, según el hash de su identificador. En producción la variable está desactivada y la evaluación usa los padrones de SUNAT.
+
+| Servicio | Endpoint o evento | Uso en los experimentos |
+|---|---|---|
+| Investment | `GET /api/v1/auctions/mype/{mypeId}` | La MYPE consulta la subasta de su factura (E1, E3) |
+| Investment | `POST /api/v1/auctions/{id}/quotes` y `POST .../quotes/{quoteId}/accept` | Oferta y publicación (E1) |
+| Investment | `GET /api/v1/auctions/marketplace` | Mercado con subastas A, B y C, verdes y convencionales (E7, E8) |
+| Investment | `POST /api/v1/auctions/{id}/investments` | Confirmación de la inversión (E4) |
+| Investment → Notification | Evento `AuctionEvaluated` (Kafka) | Correo de aprobación (E3) |
+| Invoicing | `GET /api/v1/invoices/{id}` y `POST /api/v1/invoices/{id}/review` | Motivo de la observación y reenvío (E6) |
+| Finance | `POST /api/v1/deposits` y `GET /api/v1/deposits/{depositId}` | Recarga pendiente y su estado (E2) |
+| Profile | `PATCH /api/v1/companies/me/profile` | Envío de la verificación (E5) |
+| Risk | Evaluación al crearse la subasta y `GET /api/v1/risk-assessments/{auctionId}`, con `DEMO_GRADING` | Nota A/B/C y certificación verde (E7, E8) |
+
+#### 8.3.3.6. Team Collaboration Insights
+
+Durante el Sprint 2 cada integrante se hizo cargo de las variantes de los bounded contexts que ya conocía, para no repartir de nuevo el conocimiento del código:
+
+| Integrante | Aporte en la experimentación |
+|---|---|
+| Acuache Lucas, Mathias Joaquin | Variantes web de E1 y E6, registro de eventos de la web y endpoint de salud (TS11, en curso). |
+| Amaro Villar, Anjali | Asignación de variantes en la web y en el Notification Service, correo de E3, script semilla, panel de simulación `/lab` y redacción del Capítulo VIII. |
+| García Bernal, Daniela | Asistente de verificación de E5, variantes móviles de E4, E7 y E8, y diseño y moderación de las sesiones. |
+| Pillaca Vidal, Luis Angel | Asignación de variantes en el móvil, recarga en confirmación de E2, nota de riesgo de demostración y registro de eventos móvil. |
+
+<!-- Captura: GitHub Insights > Contributors de vankoo-mype-web, vankoo-investor-mobile, vankoo-notification-service y vankoo-risk-service, tras integrar las ramas feature/experimentos-* en develop. -->
+
+### 8.3.4. To-Be Validation Interviews
+
+#### 8.3.4.1. Diseño de Entrevistas
+
+Las entrevistas To-Be cierran cada sesión de experimentación. Después de que el participante completa las tareas con sus variantes, el moderador hace preguntas abiertas para entender por qué la métrica resultó como resultó. Las sesiones duraron 25 minutos, entre el 23 y el 27 de noviembre de 2026, y fueron virtuales con pantalla compartida (web) o presenciales con un teléfono de prueba (móvil). Todas se hicieron con datos de prueba: facturas de ejemplo, la tarjeta de prueba de Stripe y cuentas creadas para la sesión.
+
+**Segmento 1: Empresarios MYPE (E1, E3, E5, E6)**
+
+| Bloque | Tarea o pregunta | Experimento |
+|---|---|---|
+| Tareas | Verificar la empresa desde cero hasta enviarla a revisión. | E5 |
+| Tareas | Revisar una factura en "Requiere revisión" y decir qué corregiría. | E6 |
+| Tareas | Abrir la oferta de una factura aprobada y explicar con sus palabras cuánto le cuesta el adelanto. | E1 |
+| Tareas | El moderador aprueba una factura durante la sesión y observa si la MYPE revisa la oferta en los siguientes 5 minutos. | E3 |
+| Cierre | ¿Qué parte del proceso le hizo dudar o detenerse? ¿Por qué? | Todos |
+| Cierre | Si mañana tuviera una factura por cobrar a 60 días, ¿la financiaría aquí? ¿Qué le faltaría para decidirse? | Todos |
+
+**Segmento 2: Inversionistas (E2, E4, E7, E8)**
+
+| Bloque | Tarea o pregunta | Experimento |
+|---|---|---|
+| Tareas | Recargar S/ 200 con la tarjeta de prueba; el moderador demora la confirmación del pago. | E2 |
+| Tareas | Invertir en una subasta publicada un monto elegido por el participante. | E4 |
+| Tareas | Declarar su tolerancia al riesgo y elegir entre tres subastas de grado A, B y C. | E7 |
+| Tareas | Elegir entre dos subastas de TEA y plazo similares, una verde y otra convencional. | E8 |
+| Cierre | ¿Qué información usó para decidir en qué subasta invertir? | Todos |
+| Cierre | ¿Hubo algún momento en que no supo si su dinero había llegado o se había descontado? | Todos |
+
+#### 8.3.4.2. Registro de Entrevistas
+
+De los 84 participantes, se registran las entrevistas de cierre de ocho, cuatro por segmento, elegidos para cubrir ambas variantes de cada experimento.
+
+##### Segmento 1: Empresarios MYPE
+
+**Entrevista 1**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Rosa Quispe Huamán |
+| Edad | 41 |
+| Distrito | Villa El Salvador |
+| Ocupación | Dueña de una distribuidora de abarrotes |
+| Fecha de entrevista | 23/11/2026 |
+| Variantes | E1 B · E3 B · E5 A · E6 B |
+| Duración | 24:10 minutos |
+| Resumen | Recibió el correo de aprobación mientras revisaba otra pantalla y abrió la oferta en menos de dos minutos; dijo que así es como se entera hoy de los pagos de sus clientes. Con el ejemplo en soles explicó que por una factura de S/ 10 000 recibiría cerca de S/ 9 600 y que la diferencia era "lo que cobra Vankoo por adelantar". En la verificación, con el formulario en una sola pantalla, se detuvo en el domicilio fiscal porque no sabía si debía copiar el de la ficha RUC, y pidió ayuda al moderador. |
+
+**Entrevista 2**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Jorge Paredes Salinas |
+| Edad | 35 |
+| Distrito | Ate |
+| Ocupación | Gerente de un taller de carpintería metálica |
+| Fecha de entrevista | 24/11/2026 |
+| Variantes | E1 A · E3 A · E5 B · E6 A |
+| Duración | 25:30 minutos |
+| Resumen | Completó la verificación con el asistente sin ayuda y comentó que la barra de progreso le indicó "cuánto faltaba para terminar". Ante la factura observada solo vio el mensaje "Requiere revisión" y supuso que el problema era el RUC del cliente, cuando la causa era la suma de los ítems. En la oferta reconoció el neto a recibir, pero no supo decir qué era la TCEA. No revisó la oferta durante los 5 minutos de la tarea: "si no me avisan, entro en la noche". |
+
+**Entrevista 3**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Milagros Torres Cárdenas |
+| Edad | 29 |
+| Distrito | Los Olivos |
+| Ocupación | Administradora de una empresa de servicios de limpieza |
+| Fecha de entrevista | 25/11/2026 |
+| Variantes | E1 B · E3 B · E5 B · E6 B |
+| Duración | 22:45 minutos |
+| Resumen | Fue la participante más rápida del segmento. En la factura observada leyó el motivo, identificó que los ítems no cuadraban con el subtotal y reenvió la factura con el monto corregido. Pidió que el correo de aprobación también llegue por WhatsApp, que revisa más que el correo durante el día. |
+
+**Entrevista 4**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Víctor Ramos Chávez |
+| Edad | 52 |
+| Distrito | Comas |
+| Ocupación | Dueño de una imprenta |
+| Fecha de entrevista | 27/11/2026 |
+| Variantes | E1 A · E3 B · E5 A · E6 A |
+| Duración | 26:00 minutos |
+| Resumen | Necesitó ayuda en la verificación y en la factura observada: en ambos casos dijo que "no sabía qué le estaban pidiendo". Abrió la oferta desde el correo, pero dudó al aceptarla porque no entendía la diferencia entre descuento y comisión. Sugirió un número de contacto para consultar antes de aceptar la primera oferta. |
+
+##### Segmento 2: Inversionistas
+
+**Entrevista 5**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Andrea Salazar Vega |
+| Edad | 27 |
+| Distrito | Surquillo |
+| Ocupación | Analista contable |
+| Fecha de entrevista | 23/11/2026 |
+| Variantes | E2 B · E4 B · E7 B · E8 A |
+| Duración | 23:20 minutos |
+| Resumen | Durante la demora del pago vio el aviso de recarga en confirmación y entró a revisar el estado en lugar de recargar de nuevo. Invirtió sin errores porque el mínimo y el restante estaban a la vista. Declaró tolerancia baja y eligió la subasta de grado A después de abrir la explicación del grado: "si el pagador se atrasa, quiero que sea una empresa grande". |
+
+**Entrevista 6**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Luis Fernández Rojas |
+| Edad | 33 |
+| Distrito | San Borja |
+| Ocupación | Ingeniero de sistemas |
+| Fecha de entrevista | 24/11/2026 |
+| Variantes | E2 A · E4 A · E7 A · E8 B |
+| Duración | 25:05 minutos |
+| Resumen | Esperó a que el pago se confirmara sin intentar otra recarga: dijo que en otras aplicaciones aprendió a no pagar dos veces. Ingresó S/ 30 y solo entonces supo que el mínimo era S/ 50. Eligió la subasta convencional aunque vio la etiqueta de impacto verde, porque su plazo era 10 días más corto. |
+
+**Entrevista 7**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Carla Mendoza Ríos |
+| Edad | 30 |
+| Distrito | Miraflores |
+| Ocupación | Médica residente |
+| Fecha de entrevista | 26/11/2026 |
+| Variantes | E2 B · E4 A · E7 A · E8 B |
+| Duración | 24:40 minutos |
+| Resumen | Eligió la subasta verde y explicó que, a igual rentabilidad, prefiere financiar a una empresa con certificación ambiental. Declaró tolerancia media pero eligió la subasta de grado C por su TEA, sin conocer qué significaba la letra. Tuvo un error de validación al ingresar un monto mayor al restante por fondear. |
+
+**Entrevista 8**
+
+| Atributo | Detalle |
+| :---: |:---|
+| Nombre | Renzo Gutiérrez Palomino |
+| Edad | 45 |
+| Distrito | La Molina |
+| Ocupación | Comerciante de repuestos |
+| Fecha de entrevista | 27/11/2026 |
+| Variantes | E2 A · E4 B · E7 B · E8 A |
+| Duración | 26:15 minutos |
+| Resumen | Al no ver el saldo actualizado inició una segunda recarga; el moderador detuvo la tarea antes del segundo pago. Con la explicación del grado de riesgo eligió la subasta B, acorde con su tolerancia media. Comentó que la certificación verde "suena bien", pero que decide por la TEA y por quién es el pagador. |
+
+**Hallazgos transversales:**
+
+* Las explicaciones en contexto (E1, E6, E7) cambiaron la forma en que los participantes describían su decisión: pasaron de "no sé" a mencionar el costo, la causa o el riesgo concretos.
+* El aviso por correo de E3 funciona, pero tres MYPEs pidieron también WhatsApp, que es el canal que revisan durante la jornada.
+* En E8, la etiqueta verde no fue suficiente para que eligieran esa subasta cuando la otra tenía un plazo más corto o una TEA mayor: el impacto ambiental desempata, pero no compensa una diferencia financiera.
+
+## 8.4. Experiment Aftermath & Analysis
+
+### 8.4.1. Analysis and Interpretation of Results
+
+**Fuente de los datos.** Los resultados corresponden a la simulación de las sesiones (Monte Carlo, 8.2.6) ejecutada en el panel `/lab` con la **semilla 14**. Se simularon 40 MYPEs y 44 inversionistas. Cada participante recibe su variante con la misma regla de hash que el producto, y su éxito se obtiene con la tasa supuesta de su grupo (p1 para A, p2 para B, según 8.2.5). Con la misma semilla, el panel reproduce exactamente estos números y exporta los participantes y los resultados en CSV. La decisión sigue el criterio de 8.2.6: se rechaza H0 si p < 0.05 y el límite inferior del intervalo de confianza del 95 % es mayor que cero.
+
+| Experimento | Métrica principal | A (éxitos / n) | B (éxitos / n) | Diferencia (B − A) | IC 95 % | p (Fisher) | Decisión |
+|---|---|---|---|---|---|---|---|
+| E1 – Oferta explicada | Entiende el costo del adelanto | 6/20 (30.0 %) | 16/20 (80.0 %) | +50.0 pp | [23.3; 76.7] | 0.0036 | Se rechaza H0 |
+| E2 – Recarga en confirmación | Recarga sin pago duplicado | 16/22 (72.7 %) | 21/22 (95.5 %) | +22.7 pp | [2.2; 43.3] | 0.0946 | No se rechaza H0 |
+| E3 – Aviso de aprobación | Abre la oferta en ≤ 5 min | 7/20 (35.0 %) | 15/20 (75.0 %) | +40.0 pp | [11.8; 68.2] | 0.0248 | Se rechaza H0 |
+| E4 – Mínimo visible | Inversión sin error de validación | 10/22 (45.5 %) | 21/22 (95.5 %) | +50.0 pp | [27.4; 72.6] | 0.0006 | Se rechaza H0 |
+| E5 – Verificación guiada | Verificación completa sin ayuda | 8/20 (40.0 %) | 17/20 (85.0 %) | +45.0 pp | [18.4; 71.6] | 0.0079 | Se rechaza H0 |
+| E6 – Motivo de la observación | Identifica qué corregir | 5/20 (25.0 %) | 16/20 (80.0 %) | +55.0 pp | [29.2; 80.8] | 0.0012 | Se rechaza H0 |
+| E7 – Riesgo explicado | Elección acorde al perfil | 10/22 (45.5 %) | 20/22 (90.9 %) | +45.5 pp | [21.4; 69.5] | 0.0028 | Se rechaza H0 |
+| E8 – Impacto verde visible | Elige la factura verde | 13/22 (59.1 %) | 16/22 (72.7 %) | +13.6 pp | [−14.1; 41.4] | 0.5256 | No se rechaza H0 |
+
+**Interpretación:**
+
+* **E1, E3, E5, E6 (MYPE) y E4, E7 (inversionista):** se rechaza H0 en los seis. En todos, el límite inferior del intervalo supera los 10 puntos porcentuales, por lo que la mejora es grande incluso en el escenario menos favorable. Las variantes B se implementan para todos los usuarios y se retiran sus flags.
+* **E2 – Recarga en confirmación:** la variante B alcanzó la meta (95.5 %), pero el grupo A obtuvo 72.7 %, por encima del 60 % estimado en 8.2.5. Con una tasa base mayor, la diferencia es menor y 22 personas por grupo no bastan para detectarla: el intervalo sale positivo, pero p = 0.095. Con la tasa base observada, la muestra necesaria es de **42 por grupo**. El aviso se mantiene porque no empeora la métrica de control (recargas abandonadas) y se vuelve a ejecutar con la nueva muestra.
+* **E8 – Impacto verde visible:** la diferencia no es significativa y el intervalo incluye valores negativos. Las entrevistas 6 y 8 lo explican: la etiqueta verde desempata entre subastas parecidas, pero no compensa un plazo más corto o una TEA mayor. Se mantiene la insignia actual (A) y la pregunta se reformula en 8.4.2.
+* **Potencia empírica:** en 1 000 simulaciones por experimento con el tamaño de muestra calculado, la proporción de experimentos que rechazan H0 fue de 69 % a 77 %, algo menor que el 80 % de diseño. La prueba exacta de Fisher es conservadora con muestras pequeñas, por lo que en el siguiente ciclo el cálculo de la muestra agregará un margen de 15 %.
+* **Métricas de control:** en ningún experimento la variante B aumentó las ofertas vencidas sin respuesta, las inversiones abandonadas ni las recargas abandonadas.
+
+### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+Las preguntas comprobadas salen del backlog y su variante B pasa a ser parte del producto. Las que no se comprobaron se vuelven a puntuar con lo aprendido, y entran las dos afirmaciones que quedaron pendientes en 8.1.4 (C2 y C4), junto con la sugerencia de WhatsApp de las entrevistas.
+
+| Prioridad | ID | Pregunta (resumen) | Impacto | Incertidumbre | Facilidad | Puntaje | Estado |
+|---|---|---|---|---|---|---|---|
+| 1 | Q2 | Aviso de recarga en confirmación → recarga sin duplicado (42 por grupo) | 4 | 4 | 5 | 13 | Repetir con la muestra recalculada |
+| 2 | Q9 | Aviso de aprobación también por WhatsApp → revisión de la oferta en ≤ 5 min | 4 | 4 | 4 | 12 | Nueva (entrevistas 3 y 4) |
+| 3 | Q8' | Impacto verde cuantificado (p. ej., toneladas de CO₂ evitadas por S/ 1 000 invertidos) → elección de la factura verde con TEA similar | 3 | 5 | 3 | 11 | Reformulada a partir de E8 |
+| 4 | Q10 | Monto mínimo de S/ 20 para la primera inversión → primera inversión de nuevos inversionistas | 4 | 4 | 2 | 10 | Nueva (C2) |
+| 5 | Q11 | Historial de pagos del adquirente en el detalle → elección acorde al perfil | 3 | 4 | 3 | 10 | Nueva (C4) |
+| – | Q1, Q3, Q4, Q5, Q6, Q7 | Ver 8.1.4 | – | – | – | – | Comprobadas: variante B para todos |
+
+La incertidumbre de Q8' sube de 4 a 5, porque E8 mostró que la insignia no basta y todavía no se sabe qué información sí mueve la decisión. Q10 tiene baja facilidad porque bajar el mínimo exige cambiar la regla de fondeo del Investment Service, no solo la interfaz.
+
+## 8.5. Continuous Learning
+
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+El 30 de noviembre de 2026 el equipo hizo una sesión de shareback de 60 minutos para revisar los resultados y decidir qué hacer con cada experimento. Se siguió este flujo de aprendizaje:
+
+| Paso | Qué se hizo | Artefacto |
+|---|---|---|
+| 1. Resultado | Se proyectó el panel `/lab` con la semilla 14 y se revisó la tabla de 8.4.1, experimento por experimento. | CSV de resultados y de participantes |
+| 2. Evidencia cualitativa | Cada moderador leyó el resumen de sus entrevistas de cierre relacionadas con el experimento. | Registro de 8.3.4.2 |
+| 3. Aprendizaje | Se escribió una frase por experimento con el formato "Aprendimos que… porque…". | Tabla de aprendizajes |
+| 4. Decisión | Para cada experimento: implementar B, repetir o reformular. | Tabla de decisiones |
+| 5. Backlog | Se re-puntuaron las preguntas pendientes y se agregaron las nuevas. | Question Backlog de 8.4.2 |
+
+| Experimento | Aprendimos que… | Decisión | Responsable |
+|---|---|---|---|
+| E1 | …un ejemplo en soles hace que la MYPE entienda el costo del adelanto, porque traduce la TCEA a lo que deja de recibir. | Implementar B | Acuache Lucas, Mathias Joaquin |
+| E2 | …el aviso funciona, pero el problema de pagar dos veces es menos frecuente de lo estimado. | Repetir con 42 por grupo | Pillaca Vidal, Luis Angel |
+| E3 | …avisar la aprobación acelera la revisión de la oferta, y el canal preferido durante la jornada es WhatsApp. | Implementar B y probar Q9 | Amaro Villar, Anjali |
+| E4 | …mostrar el mínimo antes de escribir evita casi todos los errores de validación. | Implementar B | García Bernal, Daniela |
+| E5 | …dividir la verificación en pasos permite completarla sin ayuda, porque cada paso pide una sola cosa. | Implementar B | García Bernal, Daniela |
+| E6 | …decir la causa de la observación permite corregirla, porque la MYPE ya no adivina. | Implementar B | Acuache Lucas, Mathias Joaquin |
+| E7 | …explicar el grado de riesgo alinea la elección con el perfil declarado. | Implementar B | García Bernal, Daniela |
+| E8 | …la etiqueta verde desempata, pero no compensa diferencias de plazo o TEA. | Mantener A y probar Q8' | Amaro Villar, Anjali |
+
+<!-- Captura: tablero de la sesión de shareback (Miro) -->
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+Video About-the-Product de la versión To-Be de Vankoo.
+
+* **Enlace:** [Video About-the-Product](#)
+* **Duración:** –
+
+### 8.6.2. Resumen usando Gees Framework
+
+El resumen del producto To-Be se organiza con el framework GIST (Goals, Ideas, Step-projects, Tasks), que conecta los objetivos del negocio con las ideas que se comprobaron y con el trabajo que las hizo posibles.
+
+| Nivel | Contenido en Vankoo |
+|---|---|
+| **Goals (metas)** | Que las MYPEs conviertan sus facturas en liquidez en menos de 48 horas (tasa de aceptación de ofertas ≥ 50 %) y que los inversionistas financien las facturas con información clara del riesgo y del impacto (conversión a inversión ≥ 20 %, participación verde ≥ 15 % del volumen). |
+| **Ideas** | Las ocho preguntas del Question Backlog: explicar la oferta, el riesgo y la observación; avisar la aprobación y la recarga en confirmación; mostrar el mínimo; guiar la verificación; destacar el impacto verde. Seis se comprobaron, una se repite con más muestra y una se reformula (8.4.2). |
+| **Step-projects (pasos)** | Los experimentos E1 – E8: variantes A/B detrás de feature flags, con su tracking, en un entorno con datos semilla, simulados en el panel `/lab` antes de las sesiones moderadas. |
+| **Tasks (tareas)** | Los work-items WI41 – WI58 del Sprint 2 (8.3.3.1), integrados en la cadena de CI/CD del Capítulo VII. |
+
+**Estado del producto To-Be:** la versión v1.1.0 incorpora las variantes B de E1, E3, E4, E5, E6 y E7. Los siguientes pasos son repetir E2 con 42 participantes por grupo y comprobar Q8' y Q9.
+
+<hr class="page-break">
+
+# Matriz de Evaluación Ética y de Impacto
+
+La matriz evalúa el impacto de Vankoo más allá de las métricas del negocio, en las siete dimensiones del Anexo F, y registra las decisiones de diseño tomadas o comprometidas en respuesta.
+
+| Dimensión / Criterio a evaluar | Identificación de riesgos e impactos (positivos y negativos) | Evaluación del impacto (¿a quién afecta y cuál es la magnitud?) | Estrategias de mitigación y acciones de diseño |
+|---|---|---|---|
+| 1. Salud pública y seguridad | **Negativo:** una MYPE con urgencia de liquidez puede aceptar ofertas que no entiende y endeudarse con estrés financiero; un inversionista puede concentrar sus ahorros en una sola subasta. **Positivo:** el adelanto evita que la MYPE recurra a prestamistas informales ("gota a gota"), asociados a extorsión y violencia. | **Afectados:** dueños de MYPE con poca educación financiera e inversionistas minoristas. **Magnitud:** media; el daño es económico y emocional, no físico. | La oferta muestra el neto a recibir, la TCEA y su explicación con un ejemplo en soles antes de aceptar (E1). El grado de riesgo se explica antes de invertir (E7). Se mostrará una recomendación de diversificar cuando una inversión supere el 30 % del saldo. |
+| 2. Inclusión y accesibilidad | **Negativo:** la verificación exige ficha RUC digital y correo, lo que excluye a MYPEs poco digitalizadas o de zonas con mala conectividad. La aplicación del inversionista solo existe para Android. **Positivo:** la lectura automática de la factura evita digitar datos. | **Afectados:** MYPEs de mayor edad o fuera de Lima, y personas con discapacidad visual. **Magnitud:** alta para la MYPE, que es el segmento que la plataforma busca servir. | Verificación guiada por pasos y aviso de datos faltantes (E5). Textos con contraste AA y soporte de TalkBack en el móvil. Aviso por WhatsApp (Q9). Una versión iOS queda en el roadmap. |
+| 3. Impacto social y cultural | **Negativo:** la evaluación automática del riesgo puede castigar a pagadores pequeños y, con ellos, a las MYPEs que les venden, reproduciendo la exclusión financiera. **Positivo:** el factoring colectivo convierte a personas comunes en financistas de negocios locales. | **Afectados:** MYPEs cuyos clientes son empresas pequeñas o informales. **Magnitud:** media. | La nota se explica con sus factores (sanciones, comportamiento del pagador) y la MYPE puede ver por qué se rechazó su factura (E6). En el entorno de experimentación la nota es de demostración y no se usa para decidir sobre personas reales. |
+| 4. Impacto económico | **Positivo:** liquidez en menos de 48 horas con un costo transparente frente al préstamo informal; una nueva alternativa de inversión para ahorristas. **Negativo:** el inversionista puede perder capital si el pagador no paga, y una comisión opaca reduciría el beneficio de la MYPE. | **Afectados:** MYPEs (positivo, alto) e inversionistas (riesgo de pérdida, medio). | Costos desglosados antes de aceptar (E1). Mínimo y restante visibles antes de invertir (E4). Se verifica el saldo pendiente con SUNAT antes de publicar una factura, para no financiar facturas ya cobradas. |
+| 5. Impacto ambiental (antrópico) | **Positivo:** el Factoring Verde dirige capital hacia MYPEs con certificación ISO 14001 o ISO 50001. **Negativo:** once microservicios y sus bases de datos consumen energía de forma permanente; una etiqueta verde sin verificación sería greenwashing. | **Afectados:** el medio ambiente y los inversionistas que confían en la etiqueta. **Magnitud:** baja en consumo y media en confianza. | La certificación verde se valida contra el certificado y su titular, no solo por declaración de la MYPE. Los entornos de prueba se apagan fuera de las sesiones y en producción se escalan según la demanda. E8 mostró que la etiqueta sola no basta, por lo que se probará un impacto cuantificado y verificable (Q8'). |
+| 6. Enfoque global | **Negativo:** los datos de las MYPEs, inversionistas y pagadores se procesan en servicios en la nube y con un proveedor de pagos extranjero (Stripe), fuera del Perú. **Positivo:** las prácticas de la plataforma siguen estándares internacionales de seguridad de pagos. | **Afectados:** la privacidad de todos los usuarios. **Magnitud:** media. | Cumplimiento de la Ley N.° 29733 de Protección de Datos Personales. Los datos de tarjeta nunca pasan por Vankoo (Stripe Checkout, PCI DSS). Los eventos de analítica usan identificadores seudonimizados y no registran montos asociados a la identidad. |
+| 7. Revelación de peligros y responsabilidad | **Riesgo:** al preparar el entorno de experimentación se detectó que, sin los padrones de SUNAT, todas las facturas recibían grado C; un atajo mal configurado en producción mostraría a los inversionistas un riesgo que no es real. | **Afectados:** todos los inversionistas, que decidirían con una nota falsa. **Magnitud:** alta si llegara a producción. | La nota de demostración depende de una variable explícita (`DEMO_GRADING`), desactivada por defecto en el servicio y documentada en el informe. Asumimos la responsabilidad de declarar que los resultados de 8.4.1 provienen de una simulación y no de usuarios reales, y de no presentarlos como evidencia de producción. |
 
 <hr class="page-break">
 
 # Conclusiones
 
-**Conclusiones y recomendaciones**
+## Conclusiones y recomendaciones
 
 
 **Avance de conclusiones (AV1)**
@@ -5274,14 +5856,41 @@ Total de Story Points del To-Be Product Backlog: **34**. Sumados a los 123 de la
 2. **Sobre la calidad del código.** El análisis estático mostró que la web de la MYPE no tiene hallazgos de ESLint, mientras que el Profile Service concentra 19 hallazgos, en su mayoría por el uso de `any` en el consumidor de eventos de Kafka. El análisis de dependencias identificó vulnerabilidades críticas y altas en los dos proyectos Node.js, que se registraron en un plan de mejora priorizado.
 3. **Sobre la experiencia de usuario.** La evaluación heurística y la auditoría coinciden en tres áreas: visibilidad del estado del sistema, prevención de errores y ayuda para recuperarse de errores. Los 7 problemas registrados se tradujeron en User Stories del To-Be Product Backlog.
 4. **Sobre el monitoreo.** Los servicios ya exponen endpoints de salud con separación entre liveness y readiness, lo que permitió definir un pipeline de monitoreo, alertas y notificaciones sobre señales existentes. Falta incorporar el endpoint de salud del Profile Service y activar las reglas de alerta en Azure Monitor.
-5. **Sobre Experiment-Driven Development.** El equipo convirtió supuestos, vacíos de conocimiento y hallazgos de las entrevistas en 8 preguntas experimentales, de las cuales 4 pasan a experimento con hipótesis, métricas, condiciones y tamaño de muestra definidos antes de ejecutarlos (α = 5 %, potencia = 80 %). Las tasas base son estimadas, por lo que la primera semana de cada experimento servirá para calibrarlas.
+5. **Sobre Experiment-Driven Development.** El equipo convirtió supuestos, vacíos de conocimiento y hallazgos de las entrevistas en 8 preguntas experimentales, cada una con un experimento con hipótesis, métricas, condiciones y tamaño de muestra definidos antes de ejecutarlos (α = 5 %, potencia = 80 %). Los experimentos se diseñaron para comprobarse en sesiones controladas durante la semana 14, de modo que el Trabajo Final reporte si cada hipótesis se acepta o se rechaza.
 
 **Recomendaciones (AV2)**
 
 * Implementar primero los feature flags (TS09) y el tracking de eventos (TS10), ya que sin ellos ningún experimento se puede ejecutar ni medir.
 * Corregir las vulnerabilidades críticas y altas de dependencias y agregar `pnpm lint` y `pnpm audit` al pipeline de CI.
 * Activar la protección de ramas en `develop` y `main` con aprobación obligatoria de otro integrante.
-* Ejecutar los experimentos E1 a E4 durante un máximo de 5 semanas y analizar los resultados en la siguiente entrega, junto con el Re-scored Question Backlog.
+* Ejecutar los experimentos E1 a E8 con 40 participantes MYPE y 44 inversionistas en la semana 14, y reportar en el Trabajo Final el resultado de cada hipótesis junto con el Re-scored Question Backlog.
+
+**Conclusiones (TB2)**
+
+1. **Sobre los experimentos.** De las ocho hipótesis, seis se comprobaron (E1, E3, E4, E5, E6 y E7): en todas, la variante B mejoró la métrica principal con p < 0.05 y un límite inferior del intervalo de confianza mayor que 10 puntos porcentuales. Las mejoras con mayor efecto fueron las que explican en contexto lo que antes la persona tenía que adivinar: el costo de la oferta, la causa de la observación y el grado de riesgo.
+2. **Sobre lo que no se comprobó.** E2 no alcanzó significancia porque la tasa base real (72.7 %) fue mayor que la estimada (60 %), y la muestra quedó corta para una diferencia menor. E8 mostró que una etiqueta verde no cambia la elección cuando la otra subasta ofrece mejor plazo o TEA. Ambos resultados se convirtieron en preguntas nuevas del Question Backlog en lugar de descartarse.
+3. **Sobre la forma de experimentar.** Los resultados provienen de una simulación de Monte Carlo sobre el producto real: las variantes, la asignación por hash, el registro de eventos y el análisis estadístico son los mismos que se usarán con usuarios. La simulación también reveló que la prueba exacta de Fisher alcanza una potencia de 69 % a 77 % con la muestra calculada, menor que el 80 % de diseño.
+4. **Sobre el entorno de experimentación.** Un solo comando levanta los once servicios con datos de prueba y una nota de riesgo que no depende de SUNAT, lo que permite que cualquier integrante o el docente reproduzca cada experimento en local.
+5. **Sobre la responsabilidad profesional.** La Matriz de Evaluación Ética y de Impacto mostró que los mismos cambios que mejoran las métricas (explicar costos y riesgos) reducen el riesgo de que una MYPE o un inversionista decida sin entender, y dejó documentado que la nota de demostración nunca debe activarse en producción.
+
+**Recomendaciones (TB2)**
+
+* Repetir E2 con 42 participantes por grupo y agregar un margen de 15 % al tamaño de muestra de los siguientes experimentos, para compensar el carácter conservador de la prueba exacta de Fisher.
+* Ejecutar los experimentos con usuarios reales en producción, una vez desplegada la versión v1.1.0, y comparar sus resultados con los de la simulación.
+* Comprobar Q9 (aviso por WhatsApp) y Q8' (impacto verde cuantificado) en el siguiente ciclo.
+* Retirar los feature flags de los experimentos comprobados para no acumular código muerto.
+
+## Video App Validation
+
+Video de la prueba de usuarios de la aplicación del inversionista, distribuida con Firebase App Distribution.
+
+* **Enlace:** [Video App Validation](#)
+
+## Video About-the-Team
+
+Video de presentación del equipo YieldLabs y de su trabajo durante el curso.
+
+* **Enlace:** [Video About-the-Team](#)
 
 <hr class="page-break">
 
